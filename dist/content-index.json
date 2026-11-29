@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T13:55:47.090Z",
+  "generatedAt": "2026-11-29T19:50:11.960Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 128,
   "artikelFolders": [
@@ -945,19 +945,19 @@
     },
     {
       "id": 167155059,
-      "slug": "ibadah-minggu-advent-i",
+      "slug": "ibadah-minggu-advent-i-id",
       "title": "Ibadah Minggu Advent I - ID",
       "worshipDate": "2026-11-29",
       "worshipShowDay": false,
       "date": "2026-11-28T22:08:00+07:00",
       "createdAt": "2026-11-28T22:08:47+07:00",
-      "modified": "2026-11-29T07:30:35+07:00",
+      "modified": "2026-11-30T02:49:58+07:00",
       "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember",
-      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-advent-i",
+      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-advent-i-id",
       "categorySlug": "warta-acara",
       "categories": [
         15,
@@ -1342,19 +1342,19 @@
     },
     {
       "id": 840248948,
-      "slug": "ibadah-minggu-xxv-setelah-trinitatis",
+      "slug": "ibadah-minggu-xxv-setelah-trinitatis-id",
       "title": "Ibadah Minggu XXV Setelah Trinitatis",
       "worshipDate": "2026-11-22",
       "worshipShowDay": false,
       "date": "2026-11-21T20:51:00+07:00",
       "createdAt": "2026-11-21T20:54:26+07:00",
-      "modified": "2026-11-21T20:54:26+07:00",
+      "modified": "2026-11-30T02:50:03+07:00",
       "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/22",
-      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-xxv-setelah-trinitatis",
+      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-xxv-setelah-trinitatis-id",
       "categorySlug": "warta-acara",
       "categories": [
         15,
@@ -1378,6 +1378,7 @@
         "renungan-kristen"
       ],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ikuti dan renungkan khotbah Ibadah Minggu XXV Setelah Trinitatis di HKBP Perawang. Temukan berkat firman Tuhan untuk menguatkan iman Anda.",
@@ -1479,18 +1480,18 @@
     },
     {
       "id": 299946611,
-      "slug": "penutupan-partangiangan-weyk-2026",
+      "slug": "penutupan-partangiangan-weyk-2026-btk",
       "title": "Penutupan Partangiangan Weyk 2026",
       "worshipDate": "2026-11-19",
       "date": "2026-11-18T13:43:00+07:00",
       "createdAt": "2026-11-18T13:43:00+07:00",
-      "modified": "2026-11-20T17:21:43+07:00",
+      "modified": "2026-11-30T02:50:08+07:00",
       "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/19-PenutupanPartangianganWeyk",
-      "link": "https://www.hkbpperawang.org/tata-acara/penutupan-partangiangan-weyk-2026",
+      "link": "https://www.hkbpperawang.org/tata-acara/penutupan-partangiangan-weyk-2026-btk",
       "categorySlug": "tata-acara",
       "categories": [
         33,
@@ -1502,7 +1503,7 @@
       ],
       "categoryNames": [
         "Tata Acara",
-        "B. Batak Tata Acara"
+        "B. Batak"
       ],
       "tags": [
         "partangiangan-weyk",
@@ -1511,6 +1512,7 @@
         "weyk-2026"
       ],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Tata acara Penutupan Partangiangan Weyk 2026 di HKBP Perawang. Buka ini untuk melihat Tata Acara Berbahasa Batak",
