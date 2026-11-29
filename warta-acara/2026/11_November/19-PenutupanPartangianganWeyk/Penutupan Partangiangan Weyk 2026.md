@@ -1,12 +1,12 @@
 ---
 id: 299946611
-slug: "penutupan-partangiangan-weyk-2026"
+slug: "penutupan-partangiangan-weyk-2026-btk"
 title: "Penutupan Partangiangan Weyk 2026"
 worship_date: "2026-11-19"
 post_date: "2026-11-18 13:43:00"
 created_at: "2026-11-18 13:43:00"
-modified: "2026-11-20 17:21:43"
-post_excerpt: ""
+modified: "2026-11-30 02:50:08"
+post_excerpt: "Tata acara Penutupan Partangiangan Weyk 2026 di HKBP Perawang. Buka ini untuk melihat Tata Acara Berbahasa Batak"
 post_status: "publish"
 type: "post"
 format: "artikel"
