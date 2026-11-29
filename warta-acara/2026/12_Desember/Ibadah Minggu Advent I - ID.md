@@ -1,13 +1,13 @@
 ---
 id: 167155059
-slug: "ibadah-minggu-advent-i"
+slug: "ibadah-minggu-advent-i-id"
 title: "Ibadah Minggu Advent I - ID"
 worship_date: "2026-11-29"
 worship_show_day: false
 post_date: "2026-11-28 22:08:00"
 created_at: "2026-11-28 22:08:47"
-modified: "2026-11-29 07:30:35"
-post_excerpt: ""
+modified: "2026-11-30 02:49:58"
+post_excerpt: "Ikuti Ibadah Minggu Advent I di HKBP Perawang, momen penuh harapan dan persiapan menyambut Natal."
 post_status: "publish"
 type: "post"
 format: "artikel"
