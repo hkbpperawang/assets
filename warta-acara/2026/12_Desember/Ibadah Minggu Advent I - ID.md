@@ -3,9 +3,10 @@ id: 167155059
 slug: "ibadah-minggu-advent-i"
 title: "Ibadah Minggu Advent I - ID"
 worship_date: "2026-11-29"
+worship_show_day: false
 post_date: "2026-11-28 22:08:00"
 created_at: "2026-11-28 22:08:47"
-modified: "2026-11-28 22:12:05"
+modified: "2026-11-29 07:30:35"
 post_excerpt: ""
 post_status: "publish"
 type: "post"
