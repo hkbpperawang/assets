@@ -1,13 +1,13 @@
 ---
 id: 840248948
-slug: "ibadah-minggu-xxv-setelah-trinitatis"
+slug: "ibadah-minggu-xxv-setelah-trinitatis-id"
 title: "Ibadah Minggu XXV Setelah Trinitatis"
 worship_date: "2026-11-22"
 worship_show_day: false
 post_date: "2026-11-21 20:51:00"
 created_at: "2026-11-21 20:54:26"
-modified: "2026-11-21 20:54:26"
-post_excerpt: ""
+modified: "2026-11-30 02:50:03"
+post_excerpt: "Ikuti dan renungkan khotbah Ibadah Minggu XXV Setelah Trinitatis di HKBP Perawang. Temukan berkat firman Tuhan untuk menguatkan iman Anda."
 post_status: "publish"
 type: "post"
 format: "artikel"
