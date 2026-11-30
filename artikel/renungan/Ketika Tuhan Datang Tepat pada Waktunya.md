@@ -4,7 +4,7 @@ slug: "ketika-tuhan-datang-tepat-pada-waktunya"
 title: "Ketika Tuhan Datang Tepat pada Waktunya"
 post_date: "2026-11-30 06:30:00"
 created_at: "2026-11-29 20:55:44"
-modified: "2026-11-29 20:55:44"
+modified: "2026-11-30 22:14:29"
 post_excerpt: ""
 post_status: "publish"
 type: "post"
@@ -38,10 +38,9 @@ Banyak dari kita sedang berada di bulan-bulan seperti itu. Ada yang menunggu pan
 Orang Israel menunggu jauh lebih lama. Sesudah Nabi Maleakhi, kira-kira empat ratus tahun lewat tanpa ada nabi yang bersuara, sementara janji tentang Mesias sudah mereka pegang turun-temurun. Tentang akhir penantian itu Paulus menulis kepada jemaat di Galatia:
 
 > Tetapi setelah genap waktunya, maka Allah mengutus Anak-Nya, yang lahir dari seorang perempuan dan takluk kepada hukum Taurat. Ia diutus untuk menebus mereka, yang takluk kepada hukum Taurat, supaya kita diterima menjadi anak.
->
 > Galatia 4:4-5 (TB)
 
-Kata "genap waktunya" mudah terlewat kalau kita membaca cepat. Beberapa ayat sebelumnya Paulus menjelaskannya dengan sebuah gambaran tentang seorang ahli waris yang masih kecil. Seluruh harta ayahnya sudah menjadi miliknya, tetapi ia belum boleh memegangnya, sebab ia masih diurus oleh wali dan pengawas "sampai pada saat yang telah ditentukan oleh bapanya" (ayat 2).
+Kata "genap waktunya" mudah terlewat kalau kita membaca cepat. Beberapa ayat sebelumnya Paulus menjelaskannya dengan sebuah gambaran tentang seorang ahli waris yang masih kecil. Seluruh harta ayahnya sudah menjadi miliknya, tetapi ia belum boleh memegangnya, sebab ia masih diurus oleh wali dan pengawas "sampai pada saat yang telah ditentukan oleh bapanya" (ay 2).
 
 Jadi saat itu ada, dan yang menentukannya adalah sang bapa. Anak itu sendiri tidak tahu kapan. Selama menunggu, hidupnya sehari-hari hampir tidak berbeda dari hamba di rumah itu, padahal ia tetap ahli waris.
 
