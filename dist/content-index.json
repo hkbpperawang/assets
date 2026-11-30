@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T19:50:11.960Z",
+  "generatedAt": "2026-11-30T02:02:49.884Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 128,
   "artikelFolders": [
@@ -477,6 +477,42 @@
         {
           "slug": "bersyukur",
           "name": "bersyukur"
+        },
+        {
+          "slug": "advent",
+          "name": "advent"
+        },
+        {
+          "slug": "iman-kristen",
+          "name": "iman-kristen"
+        },
+        {
+          "slug": "kedatangan-kristus",
+          "name": "kedatangan-kristus"
+        },
+        {
+          "slug": "persiapan-rohani",
+          "name": "persiapan-rohani"
+        },
+        {
+          "slug": "siswa-berprestasi",
+          "name": "siswa-berprestasi"
+        },
+        {
+          "slug": "gereja-hkpb",
+          "name": "gereja-hkpb"
+        },
+        {
+          "slug": "pendidikan-generasi-muda",
+          "name": "pendidikan-generasi-muda"
+        },
+        {
+          "slug": "dewan-diakonia",
+          "name": "dewan-diakonia"
+        },
+        {
+          "slug": "penghargaan-akademis",
+          "name": "penghargaan-akademis"
         }
       ]
     },
@@ -686,6 +722,30 @@
         {
           "slug": "renungan-kristen",
           "name": "renungan-kristen"
+        },
+        {
+          "slug": "ibadah",
+          "name": "ibadah"
+        },
+        {
+          "slug": "minggu-advent",
+          "name": "minggu-advent"
+        },
+        {
+          "slug": "hkpb-perawang",
+          "name": "hkpb-perawang"
+        },
+        {
+          "slug": "advent",
+          "name": "advent"
+        },
+        {
+          "slug": "gereja",
+          "name": "gereja"
+        },
+        {
+          "slug": "natal",
+          "name": "natal"
         }
       ]
     },
@@ -760,7 +820,16 @@
         "verified": true
       }
     ],
-    "lastCategoryId": 93
+    "lastCategoryId": 93,
+    "sectionSettings": {
+      "warta": {
+        "defaultCoverUrl": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
+        "defaultStatus": "publish",
+        "autoLanguageSlug": true,
+        "defaultWorshipShowDay": false,
+        "defaultWartaFolderMode": "latest"
+      }
+    }
   },
   "posts": [
     {
