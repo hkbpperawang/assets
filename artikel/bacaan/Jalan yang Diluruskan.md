@@ -4,7 +4,7 @@ slug: "jalan-yang-diluruskan"
 title: "Jalan yang Diluruskan"
 post_date: "2026-12-01 10:27:00"
 created_at: "2026-12-01 10:29:43"
-modified: "2026-12-01 10:29:43"
+modified: "2026-12-01 10:32:17"
 post_excerpt: ""
 post_status: "publish"
 type: "post"
@@ -39,7 +39,6 @@ Yohanes Pembaptis mengerjakan hal yang serupa. Hanya jalannya bukan jalan lintas
 Lukas menulis bahwa Yohanes datang membawa pesan yang sudah lama tertulis dalam kitab Yesaya:
 
 > seperti ada tertulis dalam kitab nubuat-nubuat Yesaya: Ada suara yang berseru-seru di padang gurun: Persiapkanlah jalan untuk Tuhan, luruskanlah jalan bagi-Nya. Setiap lembah akan ditimbun dan setiap gunung dan bukit akan menjadi rata, yang berliku-liku akan diluruskan, yang berlekuk-lekuk akan diratakan, dan semua orang akan melihat keselamatan yang dari Tuhan.
->
 > Lukas 3:4-6 (TB)
 
 Yohanes tidak membangun bait Allah yang baru. Ia tidak mengumpulkan dana atau menggambar denah. Pekerjaannya adalah menyiapkan jalan, supaya ketika Tuhan datang, orang bisa sampai kepada-Nya tanpa tersandung. Gambaran yang dipakai Yesaya itu gambaran pekerja jalan. Lembah ditimbun, bukit diratakan, jalan yang berliku diluruskan.
@@ -50,7 +49,7 @@ Bagi sebagian orang, lubang itu berupa permintaan maaf yang sudah setahun ditund
 
 ![Jalan lurus membelah bukit-bukit hijau menuju cahaya pagi, sebuah gereja kecil terlihat jauh di ujung jalan](https://cdn.hkbpperawang.org/assets/uploads/2026/jalan-yang-diluruskan-0rlb892953.webp)
 
-Minggu Adven kedua jatuh hari Minggu, 6 Desember. Sebelum hari itu tiba, masih ada waktu enam hari. Cukup untuk satu telepon, satu kunjungan, satu kalimat maaf yang diucapkan langsung. Tidak perlu menunggu sampai hati terasa siap sepenuhnya. Jalan yang diluruskan itu diluruskan sedikit demi sedikit, dengan alat yang berat dan langkah yang pelan. Pak Bonar tahu itu. Ia menambal satu lubang pagi ini, dan besok pagi ia datang lagi.
+Minggu Adven kedua jatuh hari Minggu, 6 Desember. Sebelum hari itu tiba, masih ada waktu lima hari. Cukup untuk satu telepon, satu kunjungan, satu kalimat maaf yang diucapkan langsung. Tidak perlu menunggu sampai hati terasa siap sepenuhnya. Jalan yang diluruskan itu diluruskan sedikit demi sedikit, dengan alat yang berat dan langkah yang pelan. Pak Bonar tahu itu. Ia menambal satu lubang pagi ini, dan besok pagi ia datang lagi.
 
 ## Doa
 
