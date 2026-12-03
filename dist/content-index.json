@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T04:47:10.337Z",
+  "generatedAt": "2026-12-03T16:41:46.160Z",
   "repo": "hkbpperawang/assets",
-  "totalPosts": 131,
+  "totalPosts": 132,
   "artikelFolders": [
     "bacaan",
     "berita",
@@ -832,6 +832,51 @@
     }
   },
   "posts": [
+    {
+      "id": 769262166,
+      "slug": "tata-acara-natal-lansia",
+      "title": "Tata Acara Natal Lansia",
+      "worshipDate": "2026-12-05",
+      "worshipShowDay": false,
+      "date": "2026-12-03T23:35:00+07:00",
+      "createdAt": "2026-12-03T23:41:43+07:00",
+      "modified": "2026-12-03T23:41:43+07:00",
+      "status": "publish",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-natal-lansia",
+      "categorySlug": "tata-acara",
+      "categories": [
+        33,
+        32
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal"
+      ],
+      "tags": [],
+      "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
+      "excerpt": "Tata Acara Natal Lansia",
+      "seoTitle": "Tata Acara Natal Lansia",
+      "seoDesc": "Tata Acara Natal Lansia",
+      "seoTarget": "Tata Acara Natal Lansia",
+      "pdfUrl": "https://drive.google.com/open?id=1h9dp8D-ca51ZptcsIhFKWWf239r7NBv5&usp=drive_fs",
+      "driveId": "1h9dp8D-ca51ZptcsIhFKWWf239r7NBv5",
+      "embeds": [
+        "https://drive.google.com/file/d/1h9dp8D-ca51ZptcsIhFKWWf239r7NBv5/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/Tata Acara Natal Lansia.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1h9dp8D-ca51ZptcsIhFKWWf239r7NBv5&usp=drive_fs\""
+    },
     {
       "id": 545317149,
       "slug": "bintang-yang-mendahului",
