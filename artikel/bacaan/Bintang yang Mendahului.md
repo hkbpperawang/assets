@@ -2,9 +2,9 @@
 id: 545317149
 slug: "bintang-yang-mendahului"
 title: "Bintang yang Mendahului"
-post_date: "2026-12-13 06:00:00"
+post_date: "2026-12-03 06:00:00"
 created_at: "2026-12-02 18:53:06"
-modified: "2026-12-02 18:53:06"
+modified: "2026-12-03 11:47:07"
 post_excerpt: ""
 post_status: "publish"
 type: "post"
