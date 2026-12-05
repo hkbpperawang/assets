@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T18:10:29.263Z",
+  "generatedAt": "2026-12-05T18:27:40.007Z",
   "repo": "hkbpperawang/assets",
-  "totalPosts": 134,
+  "totalPosts": 135,
   "artikelFolders": [
     "bacaan",
     "berita",
@@ -832,6 +832,60 @@
     }
   },
   "posts": [
+    {
+      "id": 110920588,
+      "slug": "ibadah-minggu-advent-ii-btk",
+      "title": "Ibadah Minggu Advent II",
+      "worshipDate": "2026-12-06",
+      "worshipShowDay": false,
+      "date": "2026-12-06T01:27:00+07:00",
+      "createdAt": "2026-12-06T01:27:37+07:00",
+      "modified": "2026-12-06T01:27:37+07:00",
+      "status": "publish",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember",
+      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-advent-ii-btk",
+      "categorySlug": "warta-acara",
+      "categories": [
+        15,
+        17,
+        19
+      ],
+      "categorySlugs": [
+        "warta-acara",
+        "ibadah-minggu",
+        "b-batak"
+      ],
+      "categoryNames": [
+        "Warta Acara",
+        "Ibadah Minggu",
+        "B. Batak"
+      ],
+      "tags": [
+        "ibadah",
+        "advent",
+        "minggu",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
+      "excerpt": "Ikuti Ibadah Minggu Advent II di HKBP Perawang, momen penuh harapan dan doa bersama jemaat.",
+      "seoTitle": "Ibadah Minggu Advent II di HKBP Perawang",
+      "seoDesc": "Ikuti Ibadah Minggu Advent II di HKBP Perawang, momen penuh harapan dan doa bersama jemaat.",
+      "seoTarget": "Ibadah Minggu Advent II HKBP Perawang",
+      "pdfUrl": "https://drive.google.com/open?id=1p9ID9ov5XAy0OWKae_NPCtraRY9XB6Um&usp=drive_fs",
+      "driveId": "1p9ID9ov5XAy0OWKae_NPCtraRY9XB6Um",
+      "embeds": [
+        "https://drive.google.com/file/d/1p9ID9ov5XAy0OWKae_NPCtraRY9XB6Um/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/Ibadah Minggu Advent II - BTK.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1p9ID9ov5XAy0OWKae_NPCtraRY9XB6Um&usp=drive_fs\""
+    },
     {
       "id": 302812860,
       "slug": "ibadah-minggu-advent-ii-id",
