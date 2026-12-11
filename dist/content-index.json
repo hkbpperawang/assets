@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T08:49:45.036Z",
+  "generatedAt": "2026-12-11T16:39:29.921Z",
   "repo": "hkbpperawang/assets",
-  "totalPosts": 141,
+  "totalPosts": 140,
   "artikelFolders": [
     "bacaan",
     "berita",
@@ -832,45 +832,6 @@
     }
   },
   "posts": [
-    {
-      "id": 249773445,
-      "slug": "test",
-      "title": "test",
-      "date": "2026-12-11T15:49:00+07:00",
-      "createdAt": "2026-12-11T15:49:43+07:00",
-      "modified": "2026-12-11T15:49:43+07:00",
-      "status": "draft",
-      "featured": false,
-      "format": "artikel",
-      "section": "postingan",
-      "storageFolder": "bacaan",
-      "link": "https://www.hkbpperawang.org/bacaan/test",
-      "categorySlug": "bacaan",
-      "categories": [
-        86
-      ],
-      "categorySlugs": [
-        "bacaan"
-      ],
-      "categoryNames": [
-        "Bacaan"
-      ],
-      "tags": [],
-      "author": "HKBP Perawang",
-      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "authorImg": "https://cdn.hkbpperawang.org/assets/images/logo/logo-hkbp-ks0j976124.webp",
-      "image": null,
-      "rawImage": null,
-      "excerpt": "test",
-      "seoTitle": "test",
-      "seoDesc": "test",
-      "seoTarget": "test",
-      "pdfUrl": null,
-      "driveId": null,
-      "embeds": [],
-      "sourcePath": "artikel/bacaan/test.md",
-      "rawMarkdown": ""
-    },
     {
       "id": 276232923,
       "slug": "jadilah-padaku",
