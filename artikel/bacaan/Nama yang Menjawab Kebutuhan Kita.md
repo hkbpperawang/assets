@@ -4,7 +4,7 @@ slug: "nama-yang-menjawab-kebutuhan-kita"
 title: "Nama yang Menjawab Kebutuhan Kita"
 post_date: "2026-12-15 06:30:00"
 created_at: "2026-12-14 02:50:38"
-modified: "2026-12-14 02:56:38"
+modified: "2026-12-14 02:59:19"
 post_excerpt: ""
 post_status: "publish"
 type: "post"
@@ -18,9 +18,9 @@ custom_fields:
     author_role: "Kontributor & Pelayanan Media Jemaat HKBP Perawang"
     author_img: "https://cdn.hkbpperawang.org/assets/images/logo/pp-mulmed-2-bb269ac391.webp"
     post_format: "artikel"
-    seo_target: "Nama yang Menjawab Kebutuhan Kita"
+    seo_target: "Yesaya 9:5 Penasihat Ajaib Raja Damai"
     site_seo_title: "Nama yang Menjawab Kebutuhan Kita"
-    site_seo_desc: "Nama yang Menjawab Kebutuhan Kita"
+    site_seo_desc: "Yesaya 9:5 menyebut Anak yang lahir sebagai Penasihat Ajaib, Allah yang Perkasa, Bapa yang Kekal, dan Raja Damai yang menjawab kebutuhan kita."
 taxonomy:
     category:
         - bacaan
