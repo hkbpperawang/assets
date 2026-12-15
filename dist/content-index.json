@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:33:09.946Z",
+  "generatedAt": "2026-12-15T08:36:00.059Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 147,
   "artikelFolders": [
@@ -838,8 +838,8 @@
       "title": "Tata Acara Natal Ama-Ina",
       "date": "2026-12-15T15:36:00+07:00",
       "createdAt": "2026-12-15T15:32:43+07:00",
-      "modified": "2026-12-15T15:33:08+07:00",
-      "status": "publish",
+      "modified": "2026-12-15T15:35:56+07:00",
+      "status": "draft",
       "featured": false,
       "format": "artikel",
       "section": "warta",
@@ -865,11 +865,11 @@
         "hkbp",
         "perawang"
       ],
-      "author": "Tim Multimedia",
+      "author": "Tim Redaksi HKBP Perawang",
       "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-ama-ina-c516a95b449d3afc6d8a7cba8010fa7798b209aa9d1dd64ef81f7812fa03c1a6.jpg",
-      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-ama-ina-c516a95b449d3afc6d8a7cba8010fa7798b209aa9d1dd64ef81f7812fa03c1a6.jpg",
-      "excerpt": "Tata Acara Perayaan Natal Kategorial Ama-Ina HKBP Perawang, Selasa 22 Desember 2026.",
+      "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
+      "excerpt": "Tata Acara Perayaan Natal Kategorial Ama-Ina HKBP Perawang, Selasa 22 Desember 2026, tema Na Marsinondang do Panondang i di Bagasan na Holom (Johannes 1:5).",
       "seoTitle": "Tata Acara Natal Ama-Ina di HKBP Perawang",
       "seoDesc": "Tata Acara Perayaan Natal Kategorial Ama-Ina HKBP Perawang, Selasa 22 Desember 2026, tema Na Marsinondang do Panondang i di Bagasan na Holom (Johannes 1:5).",
       "seoTarget": "Tata Acara Natal Ama-Ina",
@@ -878,9 +878,9 @@
       "embeds": [
         "https://drive.google.com/file/d/19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_/preview"
       ],
-      "sourcePath": "warta-acara/2026/12_Desember/22/tata-acara-natal-ama-ina.md",
+      "sourcePath": "warta-acara/2026/12_Desember/22/Tata Acara Natal Ama-Ina.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\"",
-      "sourceBlobSha": "bf856ecd7f77f88c9613bcb12574fc8f6ea9b8f7"
+      "sourceBlobSha": "a6398a6260ab76f46d58a2719898e15820cef8e6"
     },
     {
       "id": 153239554,
