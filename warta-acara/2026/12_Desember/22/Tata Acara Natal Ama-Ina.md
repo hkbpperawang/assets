@@ -2,11 +2,11 @@
 id: 784474038
 slug: "tata-acara-natal-ama-ina"
 title: "Tata Acara Natal Ama-Ina"
-post_date: "2026-12-15 15:36:00"
+post_date: "2026-12-20 18:00:00"
 created_at: "2026-12-15 15:32:43"
-modified: "2026-12-15 15:35:56"
+modified: "2026-12-15 15:37:18"
 post_excerpt: ""
-post_status: "draft"
+post_status: "publish"
 type: "post"
 format: "artikel"
 custom_fields:
