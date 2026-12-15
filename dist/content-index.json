@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T08:32:45.422Z",
+  "generatedAt": "2026-12-15T08:33:09.946Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 147,
   "artikelFolders": [
@@ -836,10 +836,10 @@
       "id": 784474038,
       "slug": "tata-acara-natal-ama-ina",
       "title": "Tata Acara Natal Ama-Ina",
-      "date": "2026-12-15T15:32:42+07:00",
+      "date": "2026-12-15T15:36:00+07:00",
       "createdAt": "2026-12-15T15:32:43+07:00",
-      "modified": "2026-12-15T15:32:43+07:00",
-      "status": "draft",
+      "modified": "2026-12-15T15:33:08+07:00",
+      "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
@@ -880,7 +880,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/22/tata-acara-natal-ama-ina.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\"",
-      "sourceBlobSha": "d485226ce1412f23b4bdf6236de5118011a981d0"
+      "sourceBlobSha": "bf856ecd7f77f88c9613bcb12574fc8f6ea9b8f7"
     },
     {
       "id": 153239554,
