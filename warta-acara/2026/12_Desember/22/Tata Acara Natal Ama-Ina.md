@@ -2,9 +2,10 @@
 id: 784474038
 slug: "tata-acara-natal-ama-ina"
 title: "Tata Acara Natal Ama-Ina"
+worship_date: "2026-12-22"
 post_date: "2026-12-20 18:00:00"
 created_at: "2026-12-15 15:32:43"
-modified: "2026-12-15 15:37:18"
+modified: "2026-12-15 16:52:06"
 post_excerpt: ""
 post_status: "publish"
 type: "post"
