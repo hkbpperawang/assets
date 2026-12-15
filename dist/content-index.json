@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T19:59:21.671Z",
+  "generatedAt": "2026-12-15T08:32:45.422Z",
   "repo": "hkbpperawang/assets",
-  "totalPosts": 146,
+  "totalPosts": 147,
   "artikelFolders": [
     "bacaan",
     "berita",
@@ -832,6 +832,56 @@
     }
   },
   "posts": [
+    {
+      "id": 784474038,
+      "slug": "tata-acara-natal-ama-ina",
+      "title": "Tata Acara Natal Ama-Ina",
+      "date": "2026-12-15T15:32:42+07:00",
+      "createdAt": "2026-12-15T15:32:43+07:00",
+      "modified": "2026-12-15T15:32:43+07:00",
+      "status": "draft",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/22",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-natal-ama-ina",
+      "categorySlug": "tata-acara",
+      "categories": [
+        33,
+        32
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal"
+      ],
+      "tags": [
+        "natal",
+        "ama-ina",
+        "tata-acara",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-ama-ina-c516a95b449d3afc6d8a7cba8010fa7798b209aa9d1dd64ef81f7812fa03c1a6.jpg",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-ama-ina-c516a95b449d3afc6d8a7cba8010fa7798b209aa9d1dd64ef81f7812fa03c1a6.jpg",
+      "excerpt": "Tata Acara Perayaan Natal Kategorial Ama-Ina HKBP Perawang, Selasa 22 Desember 2026.",
+      "seoTitle": "Tata Acara Natal Ama-Ina di HKBP Perawang",
+      "seoDesc": "Tata Acara Perayaan Natal Kategorial Ama-Ina HKBP Perawang, Selasa 22 Desember 2026, tema Na Marsinondang do Panondang i di Bagasan na Holom (Johannes 1:5).",
+      "seoTarget": "Tata Acara Natal Ama-Ina",
+      "pdfUrl": "https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs",
+      "driveId": "19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_",
+      "embeds": [
+        "https://drive.google.com/file/d/19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/22/tata-acara-natal-ama-ina.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\"",
+      "sourceBlobSha": "d485226ce1412f23b4bdf6236de5118011a981d0"
+    },
     {
       "id": 153239554,
       "slug": "nama-yang-menjawab-kebutuhan-kita",
