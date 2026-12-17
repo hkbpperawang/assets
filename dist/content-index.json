@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T07:08:53.059Z",
+  "generatedAt": "2026-12-17T07:09:14.703Z",
   "repo": "hkbpperawang/assets",
-  "totalPosts": 150,
+  "totalPosts": 151,
   "artikelFolders": [
     "bacaan",
     "berita",
@@ -933,6 +933,61 @@
       "sourcePath": "warta-acara/2026/12_Desember/22/Tata Acara Natal Ama-Ina.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\"",
       "sourceBlobSha": "d34df913e47aa0db36bead7b13ba3d17e41a4de5"
+    },
+    {
+      "id": 835644051,
+      "slug": "parturena-parpunguan-bodari-natal-2026-btk",
+      "title": "Parturena Parpunguan Bodari Natal 2026",
+      "worshipDate": "2026-12-24",
+      "date": "2026-12-17T14:09:11+07:00",
+      "createdAt": "2026-12-17T14:09:13+07:00",
+      "modified": "2026-12-17T14:09:13+07:00",
+      "status": "draft",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/24",
+      "link": "https://www.hkbpperawang.org/warta-acara/parturena-parpunguan-bodari-natal-2026-btk",
+      "categorySlug": "warta-acara",
+      "categories": [
+        33,
+        32,
+        19
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal",
+        "b-batak"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal",
+        "B. Batak"
+      ],
+      "tags": [
+        "natal",
+        "malam-natal",
+        "tata-acara",
+        "bahasa-batak",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-parpunguan-bodari-natal-2026-c385dfd9f53f5a5da4cc3b2a6e9d0bbe2c04d7f94b05f21886643add6ca062c0.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-parpunguan-bodari-natal-2026-c385dfd9f53f5a5da4cc3b2a6e9d0bbe2c04d7f94b05f21886643add6ca062c0.webp",
+      "excerpt": "Parturena Parpunguan Bodari di Parningotan Ari Hatutubu ni Tuhan Jesus, HKBP Perawang, Kamis 24 Desember 2026, topik Gabe Daging ma Hata i (Johannes 1:14-18).",
+      "seoTitle": "Parturena Parpunguan Bodari Natal 2026 di HKBP Perawang",
+      "seoDesc": "Parturena Parpunguan Bodari di Parningotan Ari Hatutubu ni Tuhan Jesus, HKBP Perawang, Kamis 24 Desember 2026, topik Gabe Daging ma Hata i (Johannes 1:14-18).",
+      "seoTarget": "Parturena Parpunguan Bodari Natal 2026",
+      "pdfUrl": "https://drive.google.com/open?id=1sr8IHdjTDCLLGMdDtK31TJHz859DaZDc&usp=drive_fs",
+      "driveId": "1sr8IHdjTDCLLGMdDtK31TJHz859DaZDc",
+      "embeds": [
+        "https://drive.google.com/file/d/1sr8IHdjTDCLLGMdDtK31TJHz859DaZDc/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/24/parturena-parpunguan-bodari-natal-2026-btk.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1sr8IHdjTDCLLGMdDtK31TJHz859DaZDc&usp=drive_fs\"",
+      "sourceBlobSha": "e571c62882bd33288641bc0e3e015bc241205176"
     },
     {
       "id": 811664487,
