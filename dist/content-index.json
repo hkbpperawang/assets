@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T07:09:48.398Z",
+  "generatedAt": "2026-12-17T07:10:14.796Z",
   "repo": "hkbpperawang/assets",
-  "totalPosts": 151,
+  "totalPosts": 152,
   "artikelFolders": [
     "bacaan",
     "berita",
@@ -988,6 +988,57 @@
       "sourcePath": "warta-acara/2026/12_Desember/22/Tata Acara Natal Ama-Ina.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\"",
       "sourceBlobSha": "d34df913e47aa0db36bead7b13ba3d17e41a4de5"
+    },
+    {
+      "id": 833986634,
+      "slug": "tata-acara-pesta-natal-i-2026",
+      "title": "Tata Acara Pesta Natal I 2026",
+      "worshipDate": "2026-12-25",
+      "date": "2026-12-17T14:10:10+07:00",
+      "createdAt": "2026-12-17T14:10:12+07:00",
+      "modified": "2026-12-17T14:10:12+07:00",
+      "status": "draft",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/25",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-pesta-natal-i-2026",
+      "categorySlug": "tata-acara",
+      "categories": [
+        33,
+        32
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal"
+      ],
+      "tags": [
+        "natal",
+        "pesta-natal",
+        "tata-acara",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-pesta-natal-i-2026-2c8a3f5a9a1d5a8ca54c0ac0b101004f29df4c79b57a7f76ab9a19e963d70c73.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-pesta-natal-i-2026-2c8a3f5a9a1d5a8ca54c0ac0b101004f29df4c79b57a7f76ab9a19e963d70c73.webp",
+      "excerpt": "Tata Acara Ibadah Natal I HKBP Perawang, Jumat 25 Desember 2026, topik Sujud Menyembah Yesus (Matius 2:1-12), dilanjutkan Parpadanan na Badia.",
+      "seoTitle": "Tata Acara Pesta Natal I 2026 di HKBP Perawang",
+      "seoDesc": "Tata Acara Ibadah Natal I HKBP Perawang, Jumat 25 Desember 2026, topik Sujud Menyembah Yesus (Matius 2:1-12), dilanjutkan Parpadanan na Badia.",
+      "seoTarget": "Tata Acara Pesta Natal I 2026",
+      "pdfUrl": "https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs",
+      "driveId": "1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4",
+      "embeds": [
+        "https://drive.google.com/file/d/1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/25/tata-acara-pesta-natal-i-2026.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs\"",
+      "sourceBlobSha": "c24d910b4cc854d2dd026f30e48f272b52963e91"
     },
     {
       "id": 811664487,
