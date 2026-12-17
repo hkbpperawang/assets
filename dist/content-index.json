@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:11:11.362Z",
+  "generatedAt": "2026-12-17T07:30:50.656Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 153,
   "artikelFolders": [
@@ -833,57 +833,6 @@
   },
   "posts": [
     {
-      "id": 833986634,
-      "slug": "tata-acara-pesta-natal-i-2026",
-      "title": "Tata Acara Pesta Natal I 2026",
-      "worshipDate": "2026-12-25",
-      "date": "2026-12-23T18:00:00+07:00",
-      "createdAt": "2026-12-17T14:10:12+07:00",
-      "modified": "2026-12-17T14:10:29+07:00",
-      "status": "publish",
-      "featured": false,
-      "format": "artikel",
-      "section": "warta",
-      "storageFolder": "2026/12_Desember/25",
-      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-pesta-natal-i-2026",
-      "categorySlug": "tata-acara",
-      "categories": [
-        33,
-        32
-      ],
-      "categorySlugs": [
-        "tata-acara",
-        "natal"
-      ],
-      "categoryNames": [
-        "Tata Acara",
-        "Natal"
-      ],
-      "tags": [
-        "natal",
-        "pesta-natal",
-        "tata-acara",
-        "hkbp",
-        "perawang"
-      ],
-      "author": "Tim Multimedia",
-      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-pesta-natal-i-2026-2c8a3f5a9a1d5a8ca54c0ac0b101004f29df4c79b57a7f76ab9a19e963d70c73.webp",
-      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-pesta-natal-i-2026-2c8a3f5a9a1d5a8ca54c0ac0b101004f29df4c79b57a7f76ab9a19e963d70c73.webp",
-      "excerpt": "Tata Acara Ibadah Natal I HKBP Perawang, Jumat 25 Desember 2026, topik Sujud Menyembah Yesus (Matius 2:1-12), dilanjutkan Parpadanan na Badia.",
-      "seoTitle": "Tata Acara Pesta Natal I 2026 di HKBP Perawang",
-      "seoDesc": "Tata Acara Ibadah Natal I HKBP Perawang, Jumat 25 Desember 2026, topik Sujud Menyembah Yesus (Matius 2:1-12), dilanjutkan Parpadanan na Badia.",
-      "seoTarget": "Tata Acara Pesta Natal I 2026",
-      "pdfUrl": "https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs",
-      "driveId": "1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4",
-      "embeds": [
-        "https://drive.google.com/file/d/1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4/preview"
-      ],
-      "sourcePath": "warta-acara/2026/12_Desember/25/tata-acara-pesta-natal-i-2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs\"",
-      "sourceBlobSha": "b29e9d3400524dd71eecfac7804fbd84a65369fb"
-    },
-    {
       "id": 279049897,
       "slug": "parturena-pesta-parjolo-natal-2026-btk",
       "title": "Parturena Pesta Parjolo Natal 2026",
@@ -937,6 +886,60 @@
       "sourcePath": "warta-acara/2026/12_Desember/25/parturena-pesta-parjolo-natal-2026-btk.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s&usp=drive_fs\"",
       "sourceBlobSha": "1b63cead31091600bf4601853ed911deac56ee32"
+    },
+    {
+      "id": 833986634,
+      "slug": "tata-acara-pesta-natal-i-2026",
+      "title": "Tata Acara Pesta Natal I 2026",
+      "worshipDate": "2026-12-25",
+      "date": "2026-12-23T18:00:00+07:00",
+      "createdAt": "2026-12-17T14:10:12+07:00",
+      "modified": "2026-12-17T14:30:47+07:00",
+      "status": "publish",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/25",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-pesta-natal-i-2026",
+      "categorySlug": "tata-acara",
+      "categories": [
+        33,
+        32,
+        72
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal",
+        "b-indonesia-natal"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal",
+        "B. Indonesia"
+      ],
+      "tags": [
+        "natal",
+        "pesta-natal",
+        "tata-acara",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-pesta-natal-i-2026-2c8a3f5a9a1d5a8ca54c0ac0b101004f29df4c79b57a7f76ab9a19e963d70c73.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-pesta-natal-i-2026-2c8a3f5a9a1d5a8ca54c0ac0b101004f29df4c79b57a7f76ab9a19e963d70c73.webp",
+      "excerpt": "Tata Acara Ibadah Natal I HKBP Perawang, Jumat 25 Desember 2026, topik Sujud Menyembah Yesus (Matius 2:1-12), dilanjutkan Parpadanan na Badia.",
+      "seoTitle": "Tata Acara Pesta Natal I 2026 di HKBP Perawang",
+      "seoDesc": "Tata Acara Ibadah Natal I HKBP Perawang, Jumat 25 Desember 2026, topik Sujud Menyembah Yesus (Matius 2:1-12), dilanjutkan Parpadanan na Badia.",
+      "seoTarget": "Tata Acara Pesta Natal I 2026",
+      "pdfUrl": "https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs",
+      "driveId": "1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4",
+      "embeds": [
+        "https://drive.google.com/file/d/1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/25/Tata Acara Pesta Natal I 2026.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs\"",
+      "sourceBlobSha": "91e57898ee952d205f6d366496d90be97b345089"
     },
     {
       "id": 805445841,
