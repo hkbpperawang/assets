@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:04:56.778Z",
+  "generatedAt": "2026-12-17T17:05:19.354Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 155,
   "artikelFolders": [
@@ -1143,10 +1143,10 @@
       "slug": "tata-acara-natal-remaja-2026",
       "title": "Tata Acara Natal Remaja 2026",
       "worshipDate": "2026-12-18",
-      "date": "2026-12-18T00:04:53+07:00",
+      "date": "2026-12-18T00:10:10+07:00",
       "createdAt": "2026-12-18T00:04:55+07:00",
-      "modified": "2026-12-18T00:04:55+07:00",
-      "status": "draft",
+      "modified": "2026-12-18T00:05:17+07:00",
+      "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
@@ -1187,7 +1187,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/18/tata-acara-natal-remaja-2026.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1P5IA7aAB7aUX2PuVLRyxE9C8ox5Vk3n0&usp=drive_fs\"",
-      "sourceBlobSha": "c510daeed3d6e7ffba329bfa8646591f13369936"
+      "sourceBlobSha": "40267b6cfd0da151403a28d301153722b07c076b"
     },
     {
       "id": 811664487,
