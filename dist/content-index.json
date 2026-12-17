@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T07:08:37.692Z",
+  "generatedAt": "2026-12-17T07:08:53.059Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 150,
   "artikelFolders": [
@@ -833,6 +833,57 @@
   },
   "posts": [
     {
+      "id": 805445841,
+      "slug": "tata-acara-malam-natal-2026",
+      "title": "Tata Acara Malam Natal 2026",
+      "worshipDate": "2026-12-24",
+      "date": "2026-12-22T18:00:00+07:00",
+      "createdAt": "2026-12-17T14:08:35+07:00",
+      "modified": "2026-12-17T14:08:51+07:00",
+      "status": "publish",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/24",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-malam-natal-2026",
+      "categorySlug": "tata-acara",
+      "categories": [
+        33,
+        32
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal"
+      ],
+      "tags": [
+        "natal",
+        "malam-natal",
+        "tata-acara",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-malam-natal-2026-8d9b829ed1325dfbd3eb13341b7a2dd8510d5de9f4a876ebe3c952c3ea8eb78d.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-malam-natal-2026-8d9b829ed1325dfbd3eb13341b7a2dd8510d5de9f4a876ebe3c952c3ea8eb78d.webp",
+      "excerpt": "Tata Acara Ibadah Malam Natal HKBP Perawang, Kamis 24 Desember 2026, topik Firman Itu Telah Menjadi Manusia (Yohanes 1:14-18).",
+      "seoTitle": "Tata Acara Malam Natal 2026 di HKBP Perawang",
+      "seoDesc": "Tata Acara Ibadah Malam Natal HKBP Perawang, Kamis 24 Desember 2026, topik Firman Itu Telah Menjadi Manusia (Yohanes 1:14-18).",
+      "seoTarget": "Tata Acara Malam Natal 2026",
+      "pdfUrl": "https://drive.google.com/open?id=19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk&usp=drive_fs",
+      "driveId": "19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk",
+      "embeds": [
+        "https://drive.google.com/file/d/19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/24/tata-acara-malam-natal-2026.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk&usp=drive_fs\"",
+      "sourceBlobSha": "c927d0ad9536a87d13f363cf603866167c200517"
+    },
+    {
       "id": 784474038,
       "slug": "tata-acara-natal-ama-ina",
       "title": "Tata Acara Natal Ama-Ina",
@@ -882,57 +933,6 @@
       "sourcePath": "warta-acara/2026/12_Desember/22/Tata Acara Natal Ama-Ina.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\"",
       "sourceBlobSha": "d34df913e47aa0db36bead7b13ba3d17e41a4de5"
-    },
-    {
-      "id": 805445841,
-      "slug": "tata-acara-malam-natal-2026",
-      "title": "Tata Acara Malam Natal 2026",
-      "worshipDate": "2026-12-24",
-      "date": "2026-12-17T14:08:33+07:00",
-      "createdAt": "2026-12-17T14:08:35+07:00",
-      "modified": "2026-12-17T14:08:35+07:00",
-      "status": "draft",
-      "featured": false,
-      "format": "artikel",
-      "section": "warta",
-      "storageFolder": "2026/12_Desember/24",
-      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-malam-natal-2026",
-      "categorySlug": "tata-acara",
-      "categories": [
-        33,
-        32
-      ],
-      "categorySlugs": [
-        "tata-acara",
-        "natal"
-      ],
-      "categoryNames": [
-        "Tata Acara",
-        "Natal"
-      ],
-      "tags": [
-        "natal",
-        "malam-natal",
-        "tata-acara",
-        "hkbp",
-        "perawang"
-      ],
-      "author": "Tim Multimedia",
-      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-malam-natal-2026-8d9b829ed1325dfbd3eb13341b7a2dd8510d5de9f4a876ebe3c952c3ea8eb78d.webp",
-      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-malam-natal-2026-8d9b829ed1325dfbd3eb13341b7a2dd8510d5de9f4a876ebe3c952c3ea8eb78d.webp",
-      "excerpt": "Tata Acara Ibadah Malam Natal HKBP Perawang, Kamis 24 Desember 2026, topik Firman Itu Telah Menjadi Manusia (Yohanes 1:14-18).",
-      "seoTitle": "Tata Acara Malam Natal 2026 di HKBP Perawang",
-      "seoDesc": "Tata Acara Ibadah Malam Natal HKBP Perawang, Kamis 24 Desember 2026, topik Firman Itu Telah Menjadi Manusia (Yohanes 1:14-18).",
-      "seoTarget": "Tata Acara Malam Natal 2026",
-      "pdfUrl": "https://drive.google.com/open?id=19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk&usp=drive_fs",
-      "driveId": "19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk",
-      "embeds": [
-        "https://drive.google.com/file/d/19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk/preview"
-      ],
-      "sourcePath": "warta-acara/2026/12_Desember/24/tata-acara-malam-natal-2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk&usp=drive_fs\"",
-      "sourceBlobSha": "1366e68044a7eee8197d4acfb6d645f3f6d07248"
     },
     {
       "id": 811664487,
