@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T07:00:00.986Z",
+  "generatedAt": "2026-12-18T07:00:25.456Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 156,
   "artikelFolders": [
@@ -1103,10 +1103,10 @@
       "slug": "tata-acara-natal-naposo-2026",
       "title": "Tata Acara Natal Naposo 2026",
       "worshipDate": "2026-12-19",
-      "date": "2026-12-18T13:59:58+07:00",
+      "date": "2026-12-18T21:30:00+07:00",
       "createdAt": "2026-12-18T13:59:59+07:00",
-      "modified": "2026-12-18T13:59:59+07:00",
-      "status": "draft",
+      "modified": "2026-12-18T14:00:23+07:00",
+      "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
@@ -1148,7 +1148,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/19/tata-acara-natal-naposo-2026.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=12uKX21OPytfLFZKODAJhoHo426eJL-AP&usp=drive_fs\"",
-      "sourceBlobSha": "ed9d964dec5d857e412867eb69c0c7d83359a3f8"
+      "sourceBlobSha": "931c0cbd3453113ec1b29a948f9209415ec45b6f"
     },
     {
       "id": 599436709,
