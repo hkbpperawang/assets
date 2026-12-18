@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T17:08:34.414Z",
+  "generatedAt": "2026-12-18T07:00:00.986Z",
   "repo": "hkbpperawang/assets",
-  "totalPosts": 155,
+  "totalPosts": 156,
   "artikelFolders": [
     "bacaan",
     "berita",
@@ -1097,6 +1097,58 @@
       "sourcePath": "warta-acara/2026/12_Desember/22/Tata Acara Natal Ama-Ina.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\"",
       "sourceBlobSha": "d34df913e47aa0db36bead7b13ba3d17e41a4de5"
+    },
+    {
+      "id": 733996983,
+      "slug": "tata-acara-natal-naposo-2026",
+      "title": "Tata Acara Natal Naposo 2026",
+      "worshipDate": "2026-12-19",
+      "date": "2026-12-18T13:59:58+07:00",
+      "createdAt": "2026-12-18T13:59:59+07:00",
+      "modified": "2026-12-18T13:59:59+07:00",
+      "status": "draft",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/19",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-natal-naposo-2026",
+      "categorySlug": "tata-acara",
+      "categories": [
+        33,
+        32
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal"
+      ],
+      "tags": [
+        "natal",
+        "natal-naposo",
+        "naposobulung",
+        "tata-acara",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-naposo-2026-8cb70a18cb5bb5a0f3250c81be4f7777aae39ccab9da166c59ec41c6b50357bd.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-naposo-2026-8cb70a18cb5bb5a0f3250c81be4f7777aae39ccab9da166c59ec41c6b50357bd.webp",
+      "excerpt": "Tata Acara Online Natal Naposobulung HKBP Perawang, Sabtu 19 Desember 2026 pukul 18.00 WIB, tema Make Room for Christ — Memberi Ruang Bagi Kristus (Lukas 2:7).",
+      "seoTitle": "Tata Acara Natal Naposo 2026 HKBP Perawang",
+      "seoDesc": "Tata Acara Online Natal Naposobulung HKBP Perawang, Sabtu 19 Desember 2026 pukul 18.00 WIB, tema Make Room for Christ — Memberi Ruang Bagi Kristus (Lukas 2:7).",
+      "seoTarget": "tata acara natal naposo hkbp perawang",
+      "pdfUrl": "https://drive.google.com/open?id=12uKX21OPytfLFZKODAJhoHo426eJL-AP&usp=drive_fs",
+      "driveId": "12uKX21OPytfLFZKODAJhoHo426eJL-AP",
+      "embeds": [
+        "https://drive.google.com/file/d/12uKX21OPytfLFZKODAJhoHo426eJL-AP/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/19/tata-acara-natal-naposo-2026.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=12uKX21OPytfLFZKODAJhoHo426eJL-AP&usp=drive_fs\"",
+      "sourceBlobSha": "ed9d964dec5d857e412867eb69c0c7d83359a3f8"
     },
     {
       "id": 599436709,
