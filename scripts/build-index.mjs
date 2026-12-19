@@ -9,6 +9,7 @@
  * website `www.hkbpperawang.org`, Dashboard CMS, dan Fake WP REST API (`/wp-json/wp/v2/*`).
  */
 
+import { execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -201,18 +202,39 @@ function deterministicNumericId(slug) {
 }
 
 /**
- * Menghitung Git blob SHA-1 (`sourceBlobSha`) yang cocok dengan `sha` pada GitHub Contents API.
- * Menormalisasi CRLF ke LF agar checkout Windows (`core.autocrlf=true`) dan runner Linux
- * menghasilkan hash objek Git yang identik dengan repositori.
+ * Menghitung Git blob SHA-1 mentah dari byte berkas (fallback bila dijalankan di luar repo Git).
  */
-function computeGitBlobSha(rawBuf) {
-  const normalized = rawBuf.includes(0x0d)
-    ? Buffer.from(rawBuf.toString("utf8").replace(/\r\n/g, "\n"), "utf8")
-    : rawBuf;
+function computeRawGitBlobSha(rawBuf) {
   return createHash("sha1")
-    .update(Buffer.from(`blob ${normalized.length}\0`))
-    .update(normalized)
+    .update(Buffer.from(`blob ${rawBuf.length}\0`))
+    .update(rawBuf)
     .digest("hex");
+}
+
+/**
+ * Menghitung canonical Git blob SHA-1 (`sourceBlobSha`) untuk seluruh path berkas dalam satu
+ * pemanggilan `git hash-object --stdin-paths` sehingga clean-filter Git (`.gitattributes` dan
+ * `core.autocrlf`) dihormati tanpa memaksa normalisasi CRLF pada berkas yang memang memakai CRLF.
+ */
+function resolveGitBlobShas(relPaths) {
+  const byPath = new Map();
+  if (relPaths.length === 0) return byPath;
+  try {
+    const stdout = execFileSync("git", ["-C", ROOT_DIR, "hash-object", "--stdin-paths"], {
+      input: `${relPaths.join("\n")}\n`,
+      encoding: "utf8",
+      maxBuffer: 10 * 1024 * 1024,
+    });
+    const hashes = stdout.trim().split(/\r?\n/);
+    if (hashes.length === relPaths.length && hashes.every((h) => /^[0-9a-f]{40}$/.test(h))) {
+      for (let i = 0; i < relPaths.length; i++) {
+        byPath.set(relPaths[i], hashes[i]);
+      }
+    }
+  } catch {
+    // Fallback per-berkas ke computeRawGitBlobSha() bila git tidak tersedia.
+  }
+  return byPath;
 }
 
 function normalizePostStatus(rawStatus) {
@@ -430,14 +452,18 @@ function buildContentIndex() {
   const wartaFolders = [...wartaFoldersSet].sort();
 
   const posts = [];
+  const markdownEntries = files
+    .map((absPath) => ({
+      absPath,
+      relPath: path.relative(ROOT_DIR, absPath).replace(/\\/g, "/"),
+    }))
+    .filter(({ relPath }) => !relPath.toLowerCase().endsWith("readme.md"));
+  const gitBlobShas = resolveGitBlobShas(markdownEntries.map((entry) => entry.relPath));
 
-  for (const absPath of files) {
-    const relPath = path.relative(ROOT_DIR, absPath).replace(/\\/g, "/");
-    if (relPath.toLowerCase().endsWith("readme.md")) continue;
-
+  for (const { absPath, relPath } of markdownEntries) {
     const rawBuf = fs.readFileSync(absPath);
     const rawMd = rawBuf.toString("utf8");
-    const sourceBlobSha = computeGitBlobSha(rawBuf);
+    const sourceBlobSha = gitBlobShas.get(relPath) ?? computeRawGitBlobSha(rawBuf);
     const { frontmatter, body } = parseFrontmatterBlock(rawMd);
 
     const status = normalizePostStatus(frontmatter.post_status || frontmatter.status);
