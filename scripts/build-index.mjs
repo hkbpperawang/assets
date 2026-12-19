@@ -199,13 +199,25 @@ function deterministicNumericId(slug) {
   return 100000 + ((hash >>> 0) % 900000000);
 }
 
+function normalizePostStatus(rawStatus) {
+  const status = String(rawStatus || "publish").trim().toLowerCase();
+  if (status === "pending" || status === "pending_review") return "pending_review";
+  if (status === "schedule" || status === "scheduled" || status === "future") return "schedule";
+  return status === "draft" || status === "private" ? status : "publish";
+}
+
 function unquote(val) {
   const trimmed = val.trim();
-  if (
-    (trimmed.startsWith('"') && trimmed.endsWith('"')) ||
-    (trimmed.startsWith("'") && trimmed.endsWith("'"))
-  ) {
-    return trimmed.slice(1, -1);
+  if (trimmed.startsWith('"') && trimmed.endsWith('"') && trimmed.length >= 2) {
+    return trimmed.slice(1, -1).replace(/\\(["\\ntr])/g, (_, ch) => {
+      if (ch === "n") return "\n";
+      if (ch === "t") return "\t";
+      if (ch === "r") return "\r";
+      return ch;
+    });
+  }
+  if (trimmed.startsWith("'") && trimmed.endsWith("'") && trimmed.length >= 2) {
+    return trimmed.slice(1, -1).replace(/''/g, "'");
   }
   return trimmed;
 }
@@ -410,8 +422,10 @@ function buildContentIndex() {
     const rawMd = fs.readFileSync(absPath, "utf8");
     const { frontmatter, body } = parseFrontmatterBlock(rawMd);
 
-    const rawStatus = String(frontmatter.post_status || frontmatter.status || "publish").toLowerCase();
-    const status = rawStatus === "draft" ? "draft" : rawStatus === "private" ? "private" : "publish";
+    const status = normalizePostStatus(frontmatter.post_status || frontmatter.status);
+    const reviewNote = String(frontmatter.review_note || "").trim() || undefined;
+    const submittedBy = String(frontmatter.submitted_by || "").trim() || undefined;
+    const submittedAt = String(frontmatter.submitted_at || "").trim() || undefined;
     const featured = Boolean(
       frontmatter.featured === true ||
         /^(?:true|1|yes)$/i.test(String(frontmatter.featured || frontmatter.custom_fields?.featured || "")),
@@ -419,7 +433,7 @@ function buildContentIndex() {
     const rawFormat = String(
       frontmatter.format || frontmatter.custom_fields?.post_format || "artikel",
     ).toLowerCase();
-    const format = ["artikel", "video", "gambar", "gallery", "musik"].includes(rawFormat)
+    const format = ["artikel", "video", "gambar", "gallery", "musik", "dokumen"].includes(rawFormat)
       ? rawFormat
       : "artikel";
 
@@ -560,6 +574,9 @@ function buildContentIndex() {
       createdAt: createdIso,
       modified: modifiedIso,
       status,
+      ...(reviewNote ? { reviewNote } : {}),
+      ...(submittedBy ? { submittedBy } : {}),
+      ...(submittedAt ? { submittedAt } : {}),
       featured,
       format,
       section,
