@@ -9,6 +9,7 @@
  * website `www.hkbpperawang.org`, Dashboard CMS, dan Fake WP REST API (`/wp-json/wp/v2/*`).
  */
 
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -197,6 +198,21 @@ function deterministicNumericId(slug) {
     hash = Math.imul(hash, 16777619);
   }
   return 100000 + ((hash >>> 0) % 900000000);
+}
+
+/**
+ * Menghitung Git blob SHA-1 (`sourceBlobSha`) yang cocok dengan `sha` pada GitHub Contents API.
+ * Menormalisasi CRLF ke LF agar checkout Windows (`core.autocrlf=true`) dan runner Linux
+ * menghasilkan hash objek Git yang identik dengan repositori.
+ */
+function computeGitBlobSha(rawBuf) {
+  const normalized = rawBuf.includes(0x0d)
+    ? Buffer.from(rawBuf.toString("utf8").replace(/\r\n/g, "\n"), "utf8")
+    : rawBuf;
+  return createHash("sha1")
+    .update(Buffer.from(`blob ${normalized.length}\0`))
+    .update(normalized)
+    .digest("hex");
 }
 
 function normalizePostStatus(rawStatus) {
@@ -419,7 +435,9 @@ function buildContentIndex() {
     const relPath = path.relative(ROOT_DIR, absPath).replace(/\\/g, "/");
     if (relPath.toLowerCase().endsWith("readme.md")) continue;
 
-    const rawMd = fs.readFileSync(absPath, "utf8");
+    const rawBuf = fs.readFileSync(absPath);
+    const rawMd = rawBuf.toString("utf8");
+    const sourceBlobSha = computeGitBlobSha(rawBuf);
     const { frontmatter, body } = parseFrontmatterBlock(rawMd);
 
     const status = normalizePostStatus(frontmatter.post_status || frontmatter.status);
@@ -601,6 +619,7 @@ function buildContentIndex() {
       embeds,
       sourcePath: relPath,
       rawMarkdown: body,
+      sourceBlobSha,
     });
   }
 
