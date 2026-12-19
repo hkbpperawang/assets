@@ -7,7 +7,7 @@ post_date: "2026-12-20 18:00:00"
 created_at: "2026-12-15 15:32:43"
 modified: "2026-12-15 16:52:06"
 post_excerpt: ""
-post_status: "publish"
+post_status: "schedule"
 type: "post"
 format: "artikel"
 custom_fields:

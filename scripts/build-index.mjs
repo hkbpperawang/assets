@@ -9,6 +9,8 @@
  * website `www.hkbpperawang.org`, Dashboard CMS, dan Fake WP REST API (`/wp-json/wp/v2/*`).
  */
 
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -199,13 +201,61 @@ function deterministicNumericId(slug) {
   return 100000 + ((hash >>> 0) % 900000000);
 }
 
+/**
+ * Menghitung Git blob SHA-1 mentah dari byte berkas (fallback bila dijalankan di luar repo Git).
+ */
+function computeRawGitBlobSha(rawBuf) {
+  return createHash("sha1")
+    .update(Buffer.from(`blob ${rawBuf.length}\0`))
+    .update(rawBuf)
+    .digest("hex");
+}
+
+/**
+ * Menghitung canonical Git blob SHA-1 (`sourceBlobSha`) untuk seluruh path berkas dalam satu
+ * pemanggilan `git hash-object --stdin-paths` sehingga clean-filter Git (`.gitattributes` dan
+ * `core.autocrlf`) dihormati tanpa memaksa normalisasi CRLF pada berkas yang memang memakai CRLF.
+ */
+function resolveGitBlobShas(relPaths) {
+  const byPath = new Map();
+  if (relPaths.length === 0) return byPath;
+  try {
+    const stdout = execFileSync("git", ["-C", ROOT_DIR, "hash-object", "--stdin-paths"], {
+      input: `${relPaths.join("\n")}\n`,
+      encoding: "utf8",
+      maxBuffer: 10 * 1024 * 1024,
+    });
+    const hashes = stdout.trim().split(/\r?\n/);
+    if (hashes.length === relPaths.length && hashes.every((h) => /^[0-9a-f]{40}$/.test(h))) {
+      for (let i = 0; i < relPaths.length; i++) {
+        byPath.set(relPaths[i], hashes[i]);
+      }
+    }
+  } catch {
+    // Fallback per-berkas ke computeRawGitBlobSha() bila git tidak tersedia.
+  }
+  return byPath;
+}
+
+function normalizePostStatus(rawStatus) {
+  const status = String(rawStatus || "publish").trim().toLowerCase();
+  if (status === "pending" || status === "pending_review") return "pending_review";
+  if (status === "schedule" || status === "scheduled" || status === "future") return "schedule";
+  return status === "draft" || status === "private" ? status : "publish";
+}
+
 function unquote(val) {
   const trimmed = val.trim();
-  if (
-    (trimmed.startsWith('"') && trimmed.endsWith('"')) ||
-    (trimmed.startsWith("'") && trimmed.endsWith("'"))
-  ) {
-    return trimmed.slice(1, -1);
+  if (trimmed.startsWith('"') && trimmed.endsWith('"') && trimmed.length >= 2) {
+    return trimmed.slice(1, -1).replace(/\\(["\\ntr])/g, (_, ch) => {
+      if (ch === "n") return "\n";
+      if (ch === "t") return "\t";
+      if (ch === "r") return "\r";
+      return ch;
+    });
+  }
+  if (trimmed.startsWith("'") && trimmed.endsWith("'") && trimmed.length >= 2) {
+    return trimmed.slice(1, -1).replace(/''/g, "'");
   }
   return trimmed;
 }
@@ -402,16 +452,24 @@ function buildContentIndex() {
   const wartaFolders = [...wartaFoldersSet].sort();
 
   const posts = [];
+  const markdownEntries = files
+    .map((absPath) => ({
+      absPath,
+      relPath: path.relative(ROOT_DIR, absPath).replace(/\\/g, "/"),
+    }))
+    .filter(({ relPath }) => !relPath.toLowerCase().endsWith("readme.md"));
+  const gitBlobShas = resolveGitBlobShas(markdownEntries.map((entry) => entry.relPath));
 
-  for (const absPath of files) {
-    const relPath = path.relative(ROOT_DIR, absPath).replace(/\\/g, "/");
-    if (relPath.toLowerCase().endsWith("readme.md")) continue;
-
-    const rawMd = fs.readFileSync(absPath, "utf8");
+  for (const { absPath, relPath } of markdownEntries) {
+    const rawBuf = fs.readFileSync(absPath);
+    const rawMd = rawBuf.toString("utf8");
+    const sourceBlobSha = gitBlobShas.get(relPath) ?? computeRawGitBlobSha(rawBuf);
     const { frontmatter, body } = parseFrontmatterBlock(rawMd);
 
-    const rawStatus = String(frontmatter.post_status || frontmatter.status || "publish").toLowerCase();
-    const status = rawStatus === "draft" ? "draft" : rawStatus === "private" ? "private" : "publish";
+    const status = normalizePostStatus(frontmatter.post_status || frontmatter.status);
+    const reviewNote = String(frontmatter.review_note || "").trim() || undefined;
+    const submittedBy = String(frontmatter.submitted_by || "").trim() || undefined;
+    const submittedAt = String(frontmatter.submitted_at || "").trim() || undefined;
     const featured = Boolean(
       frontmatter.featured === true ||
         /^(?:true|1|yes)$/i.test(String(frontmatter.featured || frontmatter.custom_fields?.featured || "")),
@@ -419,7 +477,7 @@ function buildContentIndex() {
     const rawFormat = String(
       frontmatter.format || frontmatter.custom_fields?.post_format || "artikel",
     ).toLowerCase();
-    const format = ["artikel", "video", "gambar", "gallery", "musik"].includes(rawFormat)
+    const format = ["artikel", "video", "gambar", "gallery", "musik", "dokumen"].includes(rawFormat)
       ? rawFormat
       : "artikel";
 
@@ -560,6 +618,9 @@ function buildContentIndex() {
       createdAt: createdIso,
       modified: modifiedIso,
       status,
+      ...(reviewNote ? { reviewNote } : {}),
+      ...(submittedBy ? { submittedBy } : {}),
+      ...(submittedAt ? { submittedAt } : {}),
       featured,
       format,
       section,
@@ -584,6 +645,7 @@ function buildContentIndex() {
       embeds,
       sourcePath: relPath,
       rawMarkdown: body,
+      sourceBlobSha,
     });
   }
 
