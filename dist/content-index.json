@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T15:24:04.847Z",
+  "generatedAt": "2026-12-19T15:24:18.130Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 160,
   "artikelFolders": [
@@ -1197,10 +1197,10 @@
       "slug": "ibadah-minggu-advent-iv-btk",
       "title": "Ibadah Minggu Advent IV",
       "worshipDate": "2026-12-20",
-      "date": "2026-12-19T22:20:13+07:00",
+      "date": "2026-12-19T22:26:00+07:00",
       "createdAt": "2026-12-19T22:20:15+07:00",
-      "modified": "2026-12-19T22:20:15+07:00",
-      "status": "draft",
+      "modified": "2026-12-19T22:24:16+07:00",
+      "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
@@ -1244,7 +1244,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/20/ibadah-minggu-advent-iv-btk.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1cYQoz-5qMDHKw7LKYcp05XeacJyM8qOO&usp=drive_fs\"",
-      "sourceBlobSha": "08412c5e18f0a40f47284dcb81d08f48cd3c5249"
+      "sourceBlobSha": "9db969cbb74c5446de817bb78b47427ccadbc4c7"
     },
     {
       "id": 381593792,
