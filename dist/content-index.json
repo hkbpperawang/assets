@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T11:00:31.568Z",
+  "generatedAt": "2026-12-20T19:26:41.903Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -1234,6 +1234,7 @@
       "modified": "2026-12-19T22:24:03+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/20",
@@ -1276,7 +1277,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/20/ibadah-minggu-advent-iv-id.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1w2nN-5kHzZcmr90jPZUT9xwFpRWj4OAV&usp=drive_fs\"",
-      "sourceBlobSha": "eff745252b9021570c776233c37e6554954856e1"
+      "sourceBlobSha": "dd5aec0c30e1272b159a4e462ae6233ae390a91f"
     },
     {
       "id": 185180425,
