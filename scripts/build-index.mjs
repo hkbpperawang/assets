@@ -474,6 +474,19 @@ function buildContentIndex() {
       frontmatter.featured === true ||
         /^(?:true|1|yes)$/i.test(String(frontmatter.featured || frontmatter.custom_fields?.featured || "")),
     );
+    const rawIsLocked = Boolean(
+      frontmatter.is_locked === true ||
+        frontmatter.locked === true ||
+        /^(?:true|1|yes)$/i.test(
+          String(
+            frontmatter.is_locked ||
+              frontmatter.locked ||
+              frontmatter.custom_fields?.is_locked ||
+              frontmatter.custom_fields?.locked ||
+              "",
+          ),
+        ),
+    );
     const rawFormat = String(
       frontmatter.format || frontmatter.custom_fields?.post_format || "artikel",
     ).toLowerCase();
@@ -549,6 +562,7 @@ function buildContentIndex() {
     } else if (relPath.startsWith("artikel/dokumen/") || categories.includes(22)) {
       section = "dokumen";
     }
+    const isLocked = section === "warta" && rawIsLocked;
 
     let storageFolder = "";
     if (relPath.startsWith("warta_jemaat/")) {
@@ -622,6 +636,7 @@ function buildContentIndex() {
       ...(submittedBy ? { submittedBy } : {}),
       ...(submittedAt ? { submittedAt } : {}),
       featured,
+      ...(isLocked ? { isLocked: true } : {}),
       format,
       section,
       storageFolder,
