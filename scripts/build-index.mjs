@@ -470,7 +470,7 @@ function buildContentIndex() {
     const reviewNote = String(frontmatter.review_note || "").trim() || undefined;
     const submittedBy = String(frontmatter.submitted_by || "").trim() || undefined;
     const submittedAt = String(frontmatter.submitted_at || "").trim() || undefined;
-    const stripInlineComment = (v) => String(v ?? "").replace(/\s+#.*$/, "").trim();
+    const stripInlineComment = (v) => unquote(String(v ?? "").replace(/\s+#.*$/, "")).trim();
     const featured = Boolean(
       frontmatter.featured === true ||
         /^(?:true|1|yes)$/i.test(
