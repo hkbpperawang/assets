@@ -470,20 +470,22 @@ function buildContentIndex() {
     const reviewNote = String(frontmatter.review_note || "").trim() || undefined;
     const submittedBy = String(frontmatter.submitted_by || "").trim() || undefined;
     const submittedAt = String(frontmatter.submitted_at || "").trim() || undefined;
+    const stripInlineComment = (v) => String(v ?? "").replace(/\s+#.*$/, "").trim();
     const featured = Boolean(
       frontmatter.featured === true ||
-        /^(?:true|1|yes)$/i.test(String(frontmatter.featured || frontmatter.custom_fields?.featured || "")),
+        /^(?:true|1|yes)$/i.test(
+          stripInlineComment(frontmatter.featured || frontmatter.custom_fields?.featured),
+        ),
     );
     const rawIsLocked = Boolean(
       frontmatter.is_locked === true ||
         frontmatter.locked === true ||
         /^(?:true|1|yes)$/i.test(
-          String(
+          stripInlineComment(
             frontmatter.is_locked ||
               frontmatter.locked ||
               frontmatter.custom_fields?.is_locked ||
-              frontmatter.custom_fields?.locked ||
-              "",
+              frontmatter.custom_fields?.locked,
           ),
         ),
     );
