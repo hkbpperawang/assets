@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:52:59.531Z",
+  "generatedAt": "2026-12-21T05:53:05.596Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -6797,6 +6797,7 @@
       "modified": "2026-05-31T01:54:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/31",
@@ -6819,6 +6820,7 @@
       ],
       "tags": [],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Trinitatis (31-Mei-2026) – ID",
@@ -6831,8 +6833,7 @@
         "https://drive.google.com/file/d/19aZHernI-Rs8tSJBji3nKgWqgcnQ7xsU/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/31/Ibadah Minggu Trinitatis (31-Mei-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19aZHernI-Rs8tSJBji3nKgWqgcnQ7xsU&usp=drive_fs\"",
-      "sourceBlobSha": "3151a026605c0e850ba9848c39bc5c17658c3d0d"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19aZHernI-Rs8tSJBji3nKgWqgcnQ7xsU&usp=drive_fs\""
     },
     {
       "id": 1221,
@@ -6884,6 +6885,7 @@
       "modified": "2026-05-23T21:10:42+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/23",
@@ -6906,6 +6908,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Pentakosta I (24-Mei-2026) – BTK",
@@ -6918,8 +6921,7 @@
         "https://drive.google.com/file/d/1ankcKIzEOZRqqgb5LHsUYjmO6mpqGXGr/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/23/Ibadah Minggu Pentakosta I (24-Mei-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ankcKIzEOZRqqgb5LHsUYjmO6mpqGXGr&usp=drive_fs\"",
-      "sourceBlobSha": "17cce66834c696658f430a6c50e718338a9d5a16"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ankcKIzEOZRqqgb5LHsUYjmO6mpqGXGr&usp=drive_fs\""
     },
     {
       "id": 1178,
@@ -6931,6 +6933,7 @@
       "modified": "2026-05-23T21:10:12+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/23",
@@ -6953,6 +6956,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Pentakosta I (24-Mei-2026) – ID",
@@ -6965,8 +6969,7 @@
         "https://drive.google.com/file/d/1c9sK6KrNwsxxmJaRn_hUpsmf05kPuW-O/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/23/Ibadah Minggu Pentakosta I (24-Mei-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1c9sK6KrNwsxxmJaRn_hUpsmf05kPuW-O&usp=drive_fs\"",
-      "sourceBlobSha": "673b8d47f3d19e534b7646ff6d2b17c80a962fd1"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1c9sK6KrNwsxxmJaRn_hUpsmf05kPuW-O&usp=drive_fs\""
     },
     {
       "id": 389,
@@ -7183,6 +7186,7 @@
       "modified": "2026-05-17T16:36:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/17",
@@ -7205,6 +7209,7 @@
       ],
       "tags": [],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu EXAUDI (17-Mei-2026) – BTK",
@@ -7217,8 +7222,7 @@
         "https://drive.google.com/file/d/13sPyqBP-z1xy0CQiciWZMRYsi9O_sD8u/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/17/Ibadah Minggu EXAUDI (17-Mei-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=13sPyqBP-z1xy0CQiciWZMRYsi9O_sD8u&usp=drive_fs\"",
-      "sourceBlobSha": "917cdf16a7c4ac3733e269860a6d28d99d788aef"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=13sPyqBP-z1xy0CQiciWZMRYsi9O_sD8u&usp=drive_fs\""
     },
     {
       "id": 479,
@@ -7230,6 +7234,7 @@
       "modified": "2026-05-17T16:32:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/17",
@@ -7252,6 +7257,7 @@
       ],
       "tags": [],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu EXAUDI (17-Mei-2026) – ID",
@@ -7264,8 +7270,7 @@
         "https://drive.google.com/file/d/19_AwrabhtIJHHA3km-GO9qHICI6JBFw2/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/17/Ibadah Minggu EXAUDI (17-Mei-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19_AwrabhtIJHHA3km-GO9qHICI6JBFw2&usp=drive_fs\"",
-      "sourceBlobSha": "797af95c7ee05787b8c3b6d8b94d39eafcb71dce"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19_AwrabhtIJHHA3km-GO9qHICI6JBFw2&usp=drive_fs\""
     },
     {
       "id": 266,
@@ -7317,6 +7322,7 @@
       "modified": "2026-05-10T14:32:39+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/10",
@@ -7339,6 +7345,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Rogate (10-Mei-2026) – BTK",
@@ -7351,8 +7358,7 @@
         "https://drive.google.com/file/d/1-4D3mdY-ahH8gRhdrLBWORYJzcoUb9oz/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/10/Ibadah Minggu Rogate (10-Mei-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1-4D3mdY-ahH8gRhdrLBWORYJzcoUb9oz&usp=drive_fs\"",
-      "sourceBlobSha": "ffbd07b1e7e91e39662efb9767899cfa36333297"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1-4D3mdY-ahH8gRhdrLBWORYJzcoUb9oz&usp=drive_fs\""
     },
     {
       "id": 1031,
@@ -7364,6 +7370,7 @@
       "modified": "2026-05-10T14:31:10+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/10",
@@ -7386,6 +7393,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Rogate (10-Mei-2026) – ID",
@@ -7398,8 +7406,7 @@
         "https://drive.google.com/file/d/1uPfKPUDdyPD3HwfgMylr3HRIw2-ndJKv/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/10/Ibadah Minggu Rogate (10-Mei-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1uPfKPUDdyPD3HwfgMylr3HRIw2-ndJKv&usp=drive_fs\"",
-      "sourceBlobSha": "9a0fcb6d9b2931ad6a8643c50e83fd247850e04a"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1uPfKPUDdyPD3HwfgMylr3HRIw2-ndJKv&usp=drive_fs\""
     },
     {
       "id": 1521,
