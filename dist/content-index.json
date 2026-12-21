@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:52:45.262Z",
+  "generatedAt": "2026-12-21T05:52:52.289Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -5804,6 +5804,7 @@
       "modified": "2026-07-18T19:30:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/07_Juli/18",
@@ -5826,6 +5827,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu VII Setelah Trinitatis (19-Jul-2026) – ID",
@@ -5838,8 +5840,7 @@
         "https://drive.google.com/file/d/15pa_n3bpyDREGkMKix5YEVsOSXL0qxB8/preview"
       ],
       "sourcePath": "warta-acara/2026/07_Juli/18/Ibadah Minggu VII Setelah Trinitatis (19-Jul-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=15pa_n3bpyDREGkMKix5YEVsOSXL0qxB8&usp=drive_fs\"",
-      "sourceBlobSha": "2a473e62295d779a5fe2b9312fc1486b64b83ba4"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=15pa_n3bpyDREGkMKix5YEVsOSXL0qxB8&usp=drive_fs\""
     },
     {
       "id": 1844,
@@ -5897,6 +5898,7 @@
       "modified": "2026-07-11T19:31:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/07_Juli/11",
@@ -5919,6 +5921,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu VI Dung Trinitatis (12-Jul-2026) – BTK",
@@ -5931,8 +5934,7 @@
         "https://drive.google.com/file/d/14e3ykefNH2W7pTPm7yrUlMOJss2fC7iv/preview"
       ],
       "sourcePath": "warta-acara/2026/07_Juli/11/Ibadah Minggu VI Dung Trinitatis (12-Jul-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=14e3ykefNH2W7pTPm7yrUlMOJss2fC7iv&usp=drive_fs\"",
-      "sourceBlobSha": "d28bfebdeb2747093c544a075926d719541e5745"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=14e3ykefNH2W7pTPm7yrUlMOJss2fC7iv&usp=drive_fs\""
     },
     {
       "id": 1843,
@@ -5944,6 +5946,7 @@
       "modified": "2026-07-11T19:30:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/07_Juli/11",
@@ -5966,6 +5969,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu VII Setelah Trinitatis (19-Jul-2026) – ID",
@@ -5978,8 +5982,7 @@
         "https://drive.google.com/file/d/1A0SfYCNd3v5AhFGcppMbuIlQCzhXCyKM/preview"
       ],
       "sourcePath": "warta-acara/2026/07_Juli/11/Ibadah Minggu VII Setelah Trinitatis (19-Jul-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1A0SfYCNd3v5AhFGcppMbuIlQCzhXCyKM&usp=drive_fs\"",
-      "sourceBlobSha": "f7d8cb74bf8f6213a3c4665e9c6f5de5fd829e50"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1A0SfYCNd3v5AhFGcppMbuIlQCzhXCyKM&usp=drive_fs\""
     },
     {
       "id": 1840,
@@ -6030,6 +6033,7 @@
       "modified": "2026-07-04T19:31:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/07_Juli/04",
@@ -6052,6 +6056,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu V Dung Trinitatis (05-Jul-2026) – BTK",
@@ -6064,8 +6069,7 @@
         "https://drive.google.com/file/d/1HZj-CDG3mxWYX2IyWEkQINoHUzvOZ0ZC/preview"
       ],
       "sourcePath": "warta-acara/2026/07_Juli/04/Ibadah Minggu V Dung Trinitatis (05-Jul-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1HZj-CDG3mxWYX2IyWEkQINoHUzvOZ0ZC&usp=drive_fs\"",
-      "sourceBlobSha": "f9eec0e1c738ee2c959bb5d54cca65b7fd684466"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1HZj-CDG3mxWYX2IyWEkQINoHUzvOZ0ZC&usp=drive_fs\""
     },
     {
       "id": 1833,
@@ -6077,6 +6081,7 @@
       "modified": "2026-07-04T19:30:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/07_Juli/04",
@@ -6099,6 +6104,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu V Setelah Trinitatis (05-Jun-2026) – ID",
@@ -6111,8 +6117,7 @@
         "https://drive.google.com/file/d/1OeG66OlOzEE9OdsfslLw2pCBJ4TQF-z_/preview"
       ],
       "sourcePath": "warta-acara/2026/07_Juli/04/Ibadah Minggu V Setelah Trinitatis (05-Jun-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1OeG66OlOzEE9OdsfslLw2pCBJ4TQF-z_&usp=drive_fs\"",
-      "sourceBlobSha": "98674c2a62455db0e2d569910cd0bfe2a230e3af"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1OeG66OlOzEE9OdsfslLw2pCBJ4TQF-z_&usp=drive_fs\""
     },
     {
       "id": 1830,
@@ -6163,6 +6168,7 @@
       "modified": "2026-06-27T19:31:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/06_Juni/27",
@@ -6185,6 +6191,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu IV Dung Trinitatis (28-Jun-2026) – BTK",
@@ -6197,8 +6204,7 @@
         "https://drive.google.com/file/d/1hWKcjcVKxD11N8wq8N5PWmOYPfKRRnbp/preview"
       ],
       "sourcePath": "warta-acara/2026/06_Juni/27/Ibadah Minggu IV Dung Trinitatis (28-Jun-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1hWKcjcVKxD11N8wq8N5PWmOYPfKRRnbp&usp=drive_fs\"",
-      "sourceBlobSha": "325cc0cdc1f8dfafb062ceba970741bafa74014d"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1hWKcjcVKxD11N8wq8N5PWmOYPfKRRnbp&usp=drive_fs\""
     },
     {
       "id": 1821,
@@ -6210,6 +6216,7 @@
       "modified": "2026-06-27T19:30:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/06_Juni/27",
@@ -6232,6 +6239,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu IV Setelah Trinitatis (28-Jun-2026) – ID",
@@ -6244,8 +6252,7 @@
         "https://drive.google.com/file/d/1zMc8V-qfVnAJc59hp15ZSM47ZQjN34KO/preview"
       ],
       "sourcePath": "warta-acara/2026/06_Juni/27/Ibadah Minggu IV Setelah Trinitatis (28-Jun-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zMc8V-qfVnAJc59hp15ZSM47ZQjN34KO&usp=drive_fs\"",
-      "sourceBlobSha": "6370044ad541256d00dee837662b99565c966661"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zMc8V-qfVnAJc59hp15ZSM47ZQjN34KO&usp=drive_fs\""
     },
     {
       "id": 1803,
