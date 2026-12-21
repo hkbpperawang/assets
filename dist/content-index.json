@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:52:22.341Z",
+  "generatedAt": "2026-12-21T05:52:30.926Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -4439,6 +4439,7 @@
       "modified": "2026-09-27T03:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/09_September/27",
@@ -4461,6 +4462,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XVII Dung Trinitatis (27-Sep-2026) – BTK",
@@ -4473,8 +4475,7 @@
         "https://drive.google.com/file/d/16CyDV-S3HpIYQUO8ICTbd9KqlBHRMWXr/preview"
       ],
       "sourcePath": "warta-acara/2026/09_September/27/Ibadah Minggu XVII Dung Trinitatis (27-Sep-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=16CyDV-S3HpIYQUO8ICTbd9KqlBHRMWXr&usp=drive_fs\"",
-      "sourceBlobSha": "dd61a54d1995a5020db609da06d6473441925b36"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=16CyDV-S3HpIYQUO8ICTbd9KqlBHRMWXr&usp=drive_fs\""
     },
     {
       "id": 1931,
@@ -4486,6 +4487,7 @@
       "modified": "2026-09-27T03:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/09_September/27",
@@ -4508,6 +4510,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XVII Setelah Trinitatis (27-Sep-2026) – ID",
@@ -4520,8 +4523,7 @@
         "https://drive.google.com/file/d/1Yx6yDlYuayO9WQI-0IhB50qNaniCtJ4T/preview"
       ],
       "sourcePath": "warta-acara/2026/09_September/27/Ibadah Minggu XVII Setelah Trinitatis (27-Sep-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1Yx6yDlYuayO9WQI-0IhB50qNaniCtJ4T&usp=drive_fs\"",
-      "sourceBlobSha": "c42c5839f6d57295078f9b132c3b8425376f7a1c"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1Yx6yDlYuayO9WQI-0IhB50qNaniCtJ4T&usp=drive_fs\""
     },
     {
       "id": 1929,
@@ -4572,6 +4574,7 @@
       "modified": "2026-09-19T22:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/09_September/19",
@@ -4594,6 +4597,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XVI Dung Trinitatis (20-Sep-2026) – BTK",
@@ -4606,8 +4610,7 @@
         "https://drive.google.com/file/d/1nnFbzsyHd1KeUNzGuJ02DQTdFf2zyp9T/preview"
       ],
       "sourcePath": "warta-acara/2026/09_September/19/Ibadah Minggu XVI Dung Trinitatis (20-Sep-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1nnFbzsyHd1KeUNzGuJ02DQTdFf2zyp9T&usp=drive_fs\"",
-      "sourceBlobSha": "343ad3f281e7dc099fcd9892f624d2a198503b19"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1nnFbzsyHd1KeUNzGuJ02DQTdFf2zyp9T&usp=drive_fs\""
     },
     {
       "id": 1907,
@@ -4619,6 +4622,7 @@
       "modified": "2026-09-19T22:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/09_September/19",
@@ -4641,6 +4645,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XVI Setelah Trinitatis (20-Sep-2026) – ID",
@@ -4653,8 +4658,7 @@
         "https://drive.google.com/file/d/1DSf0b2y7KR1UFQWM0e2At1ztvQgFaxt8/preview"
       ],
       "sourcePath": "warta-acara/2026/09_September/19/Ibadah Minggu XVI Setelah Trinitatis (20-Sep-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1DSf0b2y7KR1UFQWM0e2At1ztvQgFaxt8&usp=drive_fs\"",
-      "sourceBlobSha": "a391bfc0ce17595ec3d376b45028935538bc043c"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1DSf0b2y7KR1UFQWM0e2At1ztvQgFaxt8&usp=drive_fs\""
     },
     {
       "id": 1904,
@@ -4711,6 +4715,7 @@
       "modified": "2026-09-13T03:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/09_September/13",
@@ -4733,6 +4738,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XV Dung Trinitatis (13-Sep-2026) – BTK",
@@ -4745,8 +4751,7 @@
         "https://drive.google.com/file/d/1dM6mNbnRRkfxIRZ53iInHvmF8EthMsrz/preview"
       ],
       "sourcePath": "warta-acara/2026/09_September/13/Ibadah Minggu XV Dung Trinitatis (13-Sep-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1dM6mNbnRRkfxIRZ53iInHvmF8EthMsrz&usp=drive_fs\"",
-      "sourceBlobSha": "0d52b43894516d0fea3164f134a58817134fda1e"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1dM6mNbnRRkfxIRZ53iInHvmF8EthMsrz&usp=drive_fs\""
     },
     {
       "id": 1906,
@@ -4758,6 +4763,7 @@
       "modified": "2026-09-13T03:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/09_September/13",
@@ -4780,6 +4786,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XV Setelah Trinitatis (13-Sep-2026) – ID",
@@ -4792,8 +4799,7 @@
         "https://drive.google.com/file/d/1doydR9GiLo_cxhVDvFqt1qZCXMPHdJdQ/preview"
       ],
       "sourcePath": "warta-acara/2026/09_September/13/Ibadah Minggu XV Setelah Trinitatis (13-Sep-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1doydR9GiLo_cxhVDvFqt1qZCXMPHdJdQ&usp=drive_fs\"",
-      "sourceBlobSha": "9015e90f6ad90d5641d9bac82b4f8ded6ccfec6a"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1doydR9GiLo_cxhVDvFqt1qZCXMPHdJdQ&usp=drive_fs\""
     },
     {
       "id": 1901,
@@ -4844,6 +4850,7 @@
       "modified": "2026-09-06T03:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/09_September/06",
@@ -4866,6 +4873,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XIV Dung Trinitatis (06-Sep-2026) – BTK",
@@ -4878,8 +4886,7 @@
         "https://drive.google.com/file/d/1ZB8xr70VJ5-hzAoJdjRQJABFuVeqN5hw/preview"
       ],
       "sourcePath": "warta-acara/2026/09_September/06/Ibadah Minggu XIV Dung Trinitatis (06-Sep-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ZB8xr70VJ5-hzAoJdjRQJABFuVeqN5hw&usp=drive_fs\"",
-      "sourceBlobSha": "0aabf4da37712efb1fb969ffe873cb2b3d57dd5a"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ZB8xr70VJ5-hzAoJdjRQJABFuVeqN5hw&usp=drive_fs\""
     },
     {
       "id": 1903,
