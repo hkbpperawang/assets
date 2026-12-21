@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:52:30.926Z",
+  "generatedAt": "2026-12-21T05:52:37.805Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -4898,6 +4898,7 @@
       "modified": "2026-09-06T03:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/09_September/06",
@@ -4920,6 +4921,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XIV Setelah Trinitatis (06-Sep-2026) – ID",
@@ -4932,8 +4934,7 @@
         "https://drive.google.com/file/d/1ASOJG5y7nHrcZngw6vZ2P8aVabyNKsES/preview"
       ],
       "sourcePath": "warta-acara/2026/09_September/06/Ibadah Minggu XIV Setelah Trinitatis (06-Sep-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ASOJG5y7nHrcZngw6vZ2P8aVabyNKsES&usp=drive_fs\"",
-      "sourceBlobSha": "89c88217cc5d0da9687aa5d5a7a1d087df3fa370"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ASOJG5y7nHrcZngw6vZ2P8aVabyNKsES&usp=drive_fs\""
     },
     {
       "id": 1898,
@@ -4984,6 +4985,7 @@
       "modified": "2026-11-28T12:50:54+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/08_Agustus/29",
@@ -5019,8 +5021,7 @@
         "https://drive.google.com/file/d/1j7Zs7ZXe3jgSgfwkR91G-cD6lcQe9JLt/preview"
       ],
       "sourcePath": "warta-acara/2026/08_Agustus/29/Ibadah Minggu XIII Dung Trinitatis (30-Ags-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1j7Zs7ZXe3jgSgfwkR91G-cD6lcQe9JLt&usp=drive_fs\"",
-      "sourceBlobSha": "d447f109fe6e9250ac7d74e417d29b038ef5e727"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1j7Zs7ZXe3jgSgfwkR91G-cD6lcQe9JLt&usp=drive_fs\""
     },
     {
       "id": 1900,
@@ -5032,6 +5033,7 @@
       "modified": "2026-11-28T12:51:33+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/08_Agustus/29",
@@ -5067,8 +5069,7 @@
         "https://drive.google.com/file/d/1xWqmRfMt5W3ZuNHsHJunnXNbVjVBDAhO/preview"
       ],
       "sourcePath": "warta-acara/2026/08_Agustus/29/Ibadah Minggu XIII Setelah Trinitatis (30-Ags-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1xWqmRfMt5W3ZuNHsHJunnXNbVjVBDAhO&usp=drive_fs\"",
-      "sourceBlobSha": "c09394c28d4e7befb05bdf5d2d7abada982142a9"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1xWqmRfMt5W3ZuNHsHJunnXNbVjVBDAhO&usp=drive_fs\""
     },
     {
       "id": 1894,
@@ -5119,6 +5120,7 @@
       "modified": "2026-11-28T12:52:11+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/08_Agustus/22",
@@ -5154,8 +5156,7 @@
         "https://drive.google.com/file/d/1x1SvQqA6gvH8iWLBrpkzMLTkHiNiS2L4/preview"
       ],
       "sourcePath": "warta-acara/2026/08_Agustus/22/Ibadah Minggu XII Dung Trinitatis (23-Ags-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1x1SvQqA6gvH8iWLBrpkzMLTkHiNiS2L4&usp=drive_fs\"",
-      "sourceBlobSha": "e574827b80784147bbb97c2ac861cfcc10091db5"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1x1SvQqA6gvH8iWLBrpkzMLTkHiNiS2L4&usp=drive_fs\""
     },
     {
       "id": 1896,
@@ -5167,6 +5168,7 @@
       "modified": "2026-11-28T12:53:01+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/08_Agustus/22",
@@ -5202,8 +5204,7 @@
         "https://drive.google.com/file/d/1Z0dgBq6OszAG1w-tkSBlZhZX_mWAaNK0/preview"
       ],
       "sourcePath": "warta-acara/2026/08_Agustus/22/Ibadah Minggu XII Setelah Trinitatis (23-Ags-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1Z0dgBq6OszAG1w-tkSBlZhZX_mWAaNK0&usp=drive_fs\"",
-      "sourceBlobSha": "02e80b10b58c1adc4761edd91ac4e894bbebcd28"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1Z0dgBq6OszAG1w-tkSBlZhZX_mWAaNK0&usp=drive_fs\""
     },
     {
       "id": 1891,
@@ -5254,6 +5255,7 @@
       "modified": "2026-11-28T12:53:56+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/08_Agustus/15",
@@ -5289,8 +5291,7 @@
         "https://drive.google.com/file/d/1hf8mu1ERmh9IljwYUR7crqGOPf5r2fjm/preview"
       ],
       "sourcePath": "warta-acara/2026/08_Agustus/15/Ibadah Minggu XI Dung Trinitatis (16-Ags-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1hf8mu1ERmh9IljwYUR7crqGOPf5r2fjm&usp=drive_fs\"",
-      "sourceBlobSha": "aa2a7fc3c57ed58ed479dbb85bf1c776d969ca61"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1hf8mu1ERmh9IljwYUR7crqGOPf5r2fjm&usp=drive_fs\""
     },
     {
       "id": 1893,
@@ -5302,6 +5303,7 @@
       "modified": "2026-11-28T12:54:26+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/08_Agustus/15",
@@ -5337,8 +5339,7 @@
         "https://drive.google.com/file/d/1AimJIvcgV1HnOt08cFHddXVp4hT8-MQj/preview"
       ],
       "sourcePath": "warta-acara/2026/08_Agustus/15/Ibadah Minggu XI Setelah Trinitatis (16-Ags-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1AimJIvcgV1HnOt08cFHddXVp4hT8-MQj&usp=drive_fs\"",
-      "sourceBlobSha": "13d00a96c4a4817d39c5e6c25c2c92f24641e28f"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1AimJIvcgV1HnOt08cFHddXVp4hT8-MQj&usp=drive_fs\""
     },
     {
       "id": 1889,

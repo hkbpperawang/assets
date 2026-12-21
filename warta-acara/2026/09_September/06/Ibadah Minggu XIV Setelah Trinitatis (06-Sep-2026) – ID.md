@@ -8,6 +8,7 @@ post_excerpt: ""
 post_status: "publish"
 type: "post"
 author: "HKBP Perawang"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp"
     seo_target: "Ibadah Minggu XIV Setelah Trinitatis (06-Sep-2026) – ID"
