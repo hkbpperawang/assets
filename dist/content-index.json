@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:52:00.916Z",
+  "generatedAt": "2026-12-21T05:52:08.834Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -2144,6 +2144,7 @@
       "modified": "2026-12-06T01:10:27+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember",
@@ -2185,8 +2186,7 @@
         "https://drive.google.com/file/d/1kXForwg-gGDcOpw_-ZHz3xkjgeISDj0e/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/Ibadah Minggu Advent II.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1kXForwg-gGDcOpw_-ZHz3xkjgeISDj0e&usp=drive_fs\"",
-      "sourceBlobSha": "a98bff9cdb2dc302b596693c76a06e2e29a1d881"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1kXForwg-gGDcOpw_-ZHz3xkjgeISDj0e&usp=drive_fs\""
     },
     {
       "id": 60985491,
@@ -2239,6 +2239,7 @@
       "modified": "2026-12-03T23:41:43+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember",
@@ -2271,8 +2272,7 @@
         "https://drive.google.com/file/d/1h9dp8D-ca51ZptcsIhFKWWf239r7NBv5/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/Tata Acara Natal Lansia.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1h9dp8D-ca51ZptcsIhFKWWf239r7NBv5&usp=drive_fs\"",
-      "sourceBlobSha": "5bd3f0d951046642f2276e55d1aabaaf6fe49512"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1h9dp8D-ca51ZptcsIhFKWWf239r7NBv5&usp=drive_fs\""
     },
     {
       "id": 545317149,
@@ -2534,6 +2534,7 @@
       "modified": "2026-11-28T22:16:34+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember",
@@ -2575,8 +2576,7 @@
         "https://drive.google.com/file/d/1zPGm_kvyCDIVpRtRPbHxytG9mJAoAvLL/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/Ibadah Minggu Advent I - BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zPGm_kvyCDIVpRtRPbHxytG9mJAoAvLL&usp=drive_fs\"",
-      "sourceBlobSha": "864f2324194b37a7cd0d334e39fde54a088857c9"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zPGm_kvyCDIVpRtRPbHxytG9mJAoAvLL&usp=drive_fs\""
     },
     {
       "id": 167155059,
@@ -2589,6 +2589,7 @@
       "modified": "2026-11-30T02:49:58+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember",
@@ -2630,8 +2631,7 @@
         "https://drive.google.com/file/d/1m0XNU4iK0xuwpQ2oXBfPzGSdbw5BiX_a/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/Ibadah Minggu Advent I - ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1m0XNU4iK0xuwpQ2oXBfPzGSdbw5BiX_a&usp=drive_fs\"",
-      "sourceBlobSha": "3d90df6a569dc2114f87ac0912fd8e2b62517d27"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1m0XNU4iK0xuwpQ2oXBfPzGSdbw5BiX_a&usp=drive_fs\""
     },
     {
       "id": 135711797,
@@ -2940,6 +2940,7 @@
       "modified": "2026-11-21T20:58:21+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/22",
@@ -2969,6 +2970,7 @@
         "pelayanan-gereja"
       ],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ikuti dan renungkan pelayanan Ibadah Minggu XXV Dung Trinitatis di HKBP Perawang. Temukan inspirasi firman Tuhan untuk menguatkan iman Anda.",
@@ -2981,8 +2983,7 @@
         "https://drive.google.com/file/d/1KtZc5oWUV2GwUIR6NscMrI7rMRd9VFzm/preview"
       ],
       "sourcePath": "warta-acara/2026/11_November/22/Ibadah Minggu XXV Dung Trinitatis.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1KtZc5oWUV2GwUIR6NscMrI7rMRd9VFzm&usp=drive_fs\"",
-      "sourceBlobSha": "1ee417095f7e9d9e3b1d389222a0610388364e39"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1KtZc5oWUV2GwUIR6NscMrI7rMRd9VFzm&usp=drive_fs\""
     },
     {
       "id": 840248948,
@@ -2995,6 +2996,7 @@
       "modified": "2026-11-30T02:50:03+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/22",
@@ -3035,8 +3037,7 @@
         "https://drive.google.com/file/d/1J8tr58EmJ2iE0HUE6800DSFf-1JnC2-x/preview"
       ],
       "sourcePath": "warta-acara/2026/11_November/22/Ibadah Minggu XXV Setelah Trinitatis.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1J8tr58EmJ2iE0HUE6800DSFf-1JnC2-x&usp=drive_fs\"",
-      "sourceBlobSha": "ebf4aba8fcaeb669204fd9470bdd98956146b31e"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1J8tr58EmJ2iE0HUE6800DSFf-1JnC2-x&usp=drive_fs\""
     },
     {
       "id": 290120215,
@@ -3048,6 +3049,7 @@
       "modified": "2026-11-20T17:20:33+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/21-Khusus",
@@ -3070,6 +3072,7 @@
         "pelayanan-gereja"
       ],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "excerpt": "Acara Pasahaton Baju Parhobas Sintua di HKBP Perawang pada 21 November 2026",
@@ -3082,8 +3085,7 @@
         "https://drive.google.com/file/d/161-n8AuFZ9owEVl_ZNPTsaAxxEOQfOL7/preview"
       ],
       "sourcePath": "warta-acara/2026/11_November/21-Khusus/Acara Pasahaton Baju Parhobas Sintua (21-Nov-2026).md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=161-n8AuFZ9owEVl_ZNPTsaAxxEOQfOL7&usp=drive_fs\"",
-      "sourceBlobSha": "23cc4749825f171454ad81b9671dce30f28265ad"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=161-n8AuFZ9owEVl_ZNPTsaAxxEOQfOL7&usp=drive_fs\""
     },
     {
       "id": 819314677,

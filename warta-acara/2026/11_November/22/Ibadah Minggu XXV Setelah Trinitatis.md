@@ -11,6 +11,7 @@ post_excerpt: "Ikuti dan renungkan khotbah Ibadah Minggu XXV Setelah Trinitatis 
 post_status: "publish"
 type: "post"
 format: "artikel"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp"
     post_format: "artikel"

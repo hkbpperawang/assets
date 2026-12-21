@@ -10,6 +10,7 @@ post_excerpt: ""
 post_status: "publish"
 type: "post"
 format: "artikel"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp"
     post_format: "artikel"
