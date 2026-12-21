@@ -11,6 +11,7 @@ post_status: "publish"
 type: "post"
 format: "artikel"
 author: "Tim Multimedia"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-naposo-2026-8cb70a18cb5bb5a0f3250c81be4f7777aae39ccab9da166c59ec41c6b50357bd.webp"
     author: "Tim Multimedia"

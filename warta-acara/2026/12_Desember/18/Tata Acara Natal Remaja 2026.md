@@ -10,6 +10,7 @@ post_excerpt: ""
 post_status: "publish"
 type: "post"
 format: "artikel"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-remaja-2026-1b29e1e528d6f55498af97e4e440c454d002a1ff6e2b394dd0a66ec0e22ead7a.webp"
     post_format: "artikel"

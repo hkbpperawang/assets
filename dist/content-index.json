@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:26:41.903Z",
+  "generatedAt": "2026-12-21T05:52:00.916Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -1097,6 +1097,7 @@
       "modified": "2026-12-15T16:52:06+07:00",
       "status": "schedule",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/22",
@@ -1135,8 +1136,7 @@
         "https://drive.google.com/file/d/19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/22/Tata Acara Natal Ama-Ina.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\"",
-      "sourceBlobSha": "f9c521c8cfeef5fd6408c4d1346e6f8cca0e22ca"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19eMWvyErXfglI3LT2WZ4LEYP3LPZT8e_&usp=drive_fs\""
     },
     {
       "id": 241313736,
@@ -1289,6 +1289,7 @@
       "modified": "2026-12-19T22:24:16+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/20",
@@ -1330,8 +1331,7 @@
         "https://drive.google.com/file/d/1cYQoz-5qMDHKw7LKYcp05XeacJyM8qOO/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/20/ibadah-minggu-advent-iv-btk.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1cYQoz-5qMDHKw7LKYcp05XeacJyM8qOO&usp=drive_fs\"",
-      "sourceBlobSha": "9db969cbb74c5446de817bb78b47427ccadbc4c7"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1cYQoz-5qMDHKw7LKYcp05XeacJyM8qOO&usp=drive_fs\""
     },
     {
       "id": 381593792,
@@ -1383,6 +1383,7 @@
       "modified": "2026-12-18T14:00:23+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/19",
@@ -1422,8 +1423,7 @@
         "https://drive.google.com/file/d/12uKX21OPytfLFZKODAJhoHo426eJL-AP/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/19/tata-acara-natal-naposo-2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=12uKX21OPytfLFZKODAJhoHo426eJL-AP&usp=drive_fs\"",
-      "sourceBlobSha": "931c0cbd3453113ec1b29a948f9209415ec45b6f"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=12uKX21OPytfLFZKODAJhoHo426eJL-AP&usp=drive_fs\""
     },
     {
       "id": 599436709,
@@ -1475,6 +1475,7 @@
       "modified": "2026-12-18T00:08:30+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/18",
@@ -1513,8 +1514,7 @@
         "https://drive.google.com/file/d/1P5IA7aAB7aUX2PuVLRyxE9C8ox5Vk3n0/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/18/Tata Acara Natal Remaja 2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1P5IA7aAB7aUX2PuVLRyxE9C8ox5Vk3n0&usp=drive_fs\"",
-      "sourceBlobSha": "8d90db44f96a92eef4a49e896dc892f3fa7c2ca6"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1P5IA7aAB7aUX2PuVLRyxE9C8ox5Vk3n0&usp=drive_fs\""
     },
     {
       "id": 811664487,
@@ -1733,6 +1733,7 @@
       "modified": "2026-12-13T01:52:52+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember",
@@ -1774,8 +1775,7 @@
         "https://drive.google.com/file/d/1kXHQfngosnkTSeP5KHEgq2tezJUr6GDV/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/Ibadah Minggu Advent III - BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1kXHQfngosnkTSeP5KHEgq2tezJUr6GDV&usp=drive_fs\"",
-      "sourceBlobSha": "828c3a1016a2b245fdd60e1386681028ed06f35d"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1kXHQfngosnkTSeP5KHEgq2tezJUr6GDV&usp=drive_fs\""
     },
     {
       "id": 868852965,
@@ -1788,6 +1788,7 @@
       "modified": "2026-12-13T01:52:05+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember",
@@ -1829,8 +1830,7 @@
         "https://drive.google.com/file/d/1536aLpfWzMzIR4U919_ECUN4YxtqVCUO/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/Ibadah Minggu Advent III.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1536aLpfWzMzIR4U919_ECUN4YxtqVCUO&usp=drive_fs\"",
-      "sourceBlobSha": "2e26c92d3fcf2e7ba68a37a92eac6e7e5cef6f5d"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1536aLpfWzMzIR4U919_ECUN4YxtqVCUO&usp=drive_fs\""
     },
     {
       "id": 883439472,
@@ -2089,6 +2089,7 @@
       "modified": "2026-12-06T01:27:37+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember",
@@ -2130,8 +2131,7 @@
         "https://drive.google.com/file/d/1p9ID9ov5XAy0OWKae_NPCtraRY9XB6Um/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/Ibadah Minggu Advent II - BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1p9ID9ov5XAy0OWKae_NPCtraRY9XB6Um&usp=drive_fs\"",
-      "sourceBlobSha": "013ca90e9ec8e79892868e1b705b091d5a6da226"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1p9ID9ov5XAy0OWKae_NPCtraRY9XB6Um&usp=drive_fs\""
     },
     {
       "id": 302812860,
