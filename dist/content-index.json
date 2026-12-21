@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:53:05.596Z",
+  "generatedAt": "2026-12-21T05:53:12.168Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -7457,6 +7457,7 @@
       "modified": "2026-05-03T02:29:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/03",
@@ -7479,6 +7480,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Kantate (03-Mei-2026) – BTK",
@@ -7491,8 +7493,7 @@
         "https://drive.google.com/file/d/1s3onjGVpcwwzxUYR37BVV4ZzHd_psA2O/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/03/Ibadah Minggu Kantate (03-Mei-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1s3onjGVpcwwzxUYR37BVV4ZzHd_psA2O&usp=drive_fs\"",
-      "sourceBlobSha": "3bae2b729fbff72f850be371df92aae4d1e9e84a"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1s3onjGVpcwwzxUYR37BVV4ZzHd_psA2O&usp=drive_fs\""
     },
     {
       "id": 1534,
@@ -7504,6 +7505,7 @@
       "modified": "2026-05-03T02:28:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/05_Mei/03",
@@ -7526,6 +7528,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Kantate (03-Mei-2026) – ID",
@@ -7538,8 +7541,7 @@
         "https://drive.google.com/file/d/1NVyo8knEjlKFmfJ6rdvmj4upGolI_c1G/preview"
       ],
       "sourcePath": "warta-acara/2026/05_Mei/03/Ibadah Minggu Kantate (03-Mei-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1NVyo8knEjlKFmfJ6rdvmj4upGolI_c1G&usp=drive_fs\"",
-      "sourceBlobSha": "bc9c62882680667157c0110cd834b7ee7e064278"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1NVyo8knEjlKFmfJ6rdvmj4upGolI_c1G&usp=drive_fs\""
     },
     {
       "id": 1523,
@@ -7590,6 +7592,7 @@
       "modified": "2026-04-26T02:29:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/04_April/26",
@@ -7612,6 +7615,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Jubilate (26-April-2026) – BTK",
@@ -7624,8 +7628,7 @@
         "https://drive.google.com/file/d/1-Fd-h2LjSi46YMKuD65ySvcTN_iz7Zny/preview"
       ],
       "sourcePath": "warta-acara/2026/04_April/26/Ibadah Minggu Jubilate (26-April-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1-Fd-h2LjSi46YMKuD65ySvcTN_iz7Zny&usp=drive_fs\"",
-      "sourceBlobSha": "a12444c56a5a644f5afa4d408242c73daf57f65d"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1-Fd-h2LjSi46YMKuD65ySvcTN_iz7Zny&usp=drive_fs\""
     },
     {
       "id": 1541,
@@ -7637,6 +7640,7 @@
       "modified": "2026-04-26T02:29:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/04_April/26",
@@ -7659,6 +7663,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu Jubilate (26-April-2026) – ID",
@@ -7671,8 +7676,7 @@
         "https://drive.google.com/file/d/1S51WW1STuE37K37OElRZjGmdToVecmcd/preview"
       ],
       "sourcePath": "warta-acara/2026/04_April/26/Ibadah Minggu Jubilate (26-April-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1S51WW1STuE37K37OElRZjGmdToVecmcd&usp=drive_fs\"",
-      "sourceBlobSha": "5ad10c4fb75f2d43c6c98e238282e0fe787600f5"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1S51WW1STuE37K37OElRZjGmdToVecmcd&usp=drive_fs\""
     },
     {
       "id": 1711,
@@ -7723,6 +7727,7 @@
       "modified": "2026-04-19T02:30:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/04_April/19",
@@ -7745,6 +7750,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu MISERICORDIAS DOMINI (19-April-2026) – BTK",
@@ -7757,8 +7763,7 @@
         "https://drive.google.com/file/d/1aTYZtWiO7U9mMexfb29_waKF1oK4huA_/preview"
       ],
       "sourcePath": "warta-acara/2026/04_April/19/Ibadah Minggu MISERICORDIAS DOMINI (19-April-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1aTYZtWiO7U9mMexfb29_waKF1oK4huA_&usp=drive_fs\"",
-      "sourceBlobSha": "f8bf23355af0b1e884f7530a54a23df4a867ee47"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1aTYZtWiO7U9mMexfb29_waKF1oK4huA_&usp=drive_fs\""
     },
     {
       "id": 1545,
@@ -7770,6 +7775,7 @@
       "modified": "2026-04-19T02:29:59+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/04_April/19",
@@ -7792,6 +7798,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu MISERICORDIAS DOMINI (19-April-2026) – ID",
@@ -7804,8 +7811,7 @@
         "https://drive.google.com/file/d/1qareNi7mnZ1uHwnSiO35kaQ2aiUbMXja/preview"
       ],
       "sourcePath": "warta-acara/2026/04_April/19/Ibadah Minggu MISERICORDIAS DOMINI (19-April-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1qareNi7mnZ1uHwnSiO35kaQ2aiUbMXja&usp=drive_fs\"",
-      "sourceBlobSha": "0a7ae7aaf2bdc4db275dbf89d863ee321b9d56be"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1qareNi7mnZ1uHwnSiO35kaQ2aiUbMXja&usp=drive_fs\""
     },
     {
       "id": 1452,
@@ -7975,6 +7981,7 @@
       "modified": "2025-09-21T20:46:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2025/09_September/21",
@@ -8002,6 +8009,7 @@
         "gereja-hkbp-perawang"
       ],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "excerpt": "Rincian Ibadah Minggu XIV Dung Trinitatis yang diselenggarakan oleh Gereja HKBP Perawang",
@@ -8014,8 +8022,7 @@
         "https://drive.google.com/file/d/1YaEUiAgCbUpy3Z8AyT4AYrktJsFl4u4F/preview"
       ],
       "sourcePath": "warta-acara/2025/09_September/21/Ibadah Minggu XIV Dung Trinitatis (21-Sep-2025) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1YaEUiAgCbUpy3Z8AyT4AYrktJsFl4u4F&usp=drive_fs\"",
-      "sourceBlobSha": "ecac177b178faf26a43b27932fdc3c5987c6f40b"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1YaEUiAgCbUpy3Z8AyT4AYrktJsFl4u4F&usp=drive_fs\""
     },
     {
       "id": 413677336,
