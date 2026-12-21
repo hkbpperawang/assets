@@ -10,6 +10,7 @@ post_excerpt: "Tata acara Penutupan Partangiangan Weyk 2026 di HKBP Perawang. Bu
 post_status: "publish"
 type: "post"
 format: "artikel"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp"
     post_format: "artikel"

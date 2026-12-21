@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:52:08.834Z",
+  "generatedAt": "2026-12-21T05:52:15.645Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -3137,6 +3137,7 @@
       "modified": "2026-11-30T02:50:08+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/19-PenutupanPartangianganWeyk",
@@ -3174,8 +3175,7 @@
         "https://drive.google.com/file/d/1hZnptA4jK8VweV5vfpvkM6MVrMqFGE9C/preview"
       ],
       "sourcePath": "warta-acara/2026/11_November/19-PenutupanPartangianganWeyk/Penutupan Partangiangan Weyk 2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1hZnptA4jK8VweV5vfpvkM6MVrMqFGE9C&usp=drive_fs\"",
-      "sourceBlobSha": "ae947bd4621ca238414d9749066fa50553a74307"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1hZnptA4jK8VweV5vfpvkM6MVrMqFGE9C&usp=drive_fs\""
     },
     {
       "id": 121714005,
@@ -3327,6 +3327,7 @@
       "modified": "2026-11-14T23:06:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/15",
@@ -3354,6 +3355,7 @@
         "gereja-hkbp-perawang"
       ],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "excerpt": "Baca ringkasan ibadah minggu ke-XXIV Dung Trinitatis di Gereja HKBP Perawang",
@@ -3366,8 +3368,7 @@
         "https://drive.google.com/file/d/1UDoeWFDRKXPUx_stwOWh0ncY244BPlnP/preview"
       ],
       "sourcePath": "warta-acara/2026/11_November/15/Ibadah Minggu XXIV Dung Trinitatis (15-Nov-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1UDoeWFDRKXPUx_stwOWh0ncY244BPlnP&usp=drive_fs\"",
-      "sourceBlobSha": "aaee47e1baeea696a5564ff1ce3af97848972762"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1UDoeWFDRKXPUx_stwOWh0ncY244BPlnP&usp=drive_fs\""
     },
     {
       "id": 412588665,
@@ -3379,6 +3380,7 @@
       "modified": "2026-11-14T23:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/15",
@@ -3405,6 +3407,7 @@
         "trinitatis"
       ],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Rencana Ibadah Minggu XXIII Setelah Trinitatis, Gereja HKBP Perawang, 15-Nov-2026",
@@ -3417,8 +3420,7 @@
         "https://drive.google.com/file/d/10FJZWGaPcklNwCDcJ0VIuU9oyeyNRkfA/preview"
       ],
       "sourcePath": "warta-acara/2026/11_November/15/Ibadah Minggu XXIV Setelah Trinitatis (15-Nov-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=10FJZWGaPcklNwCDcJ0VIuU9oyeyNRkfA&usp=drive_fs\"",
-      "sourceBlobSha": "66398f2f97a75f791fd756a81e8008f675e3cfad"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=10FJZWGaPcklNwCDcJ0VIuU9oyeyNRkfA&usp=drive_fs\""
     },
     {
       "id": 734449147,
@@ -3528,6 +3530,7 @@
       "modified": "2026-11-08T00:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/08",
@@ -3550,6 +3553,7 @@
       ],
       "tags": [],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "excerpt": "Ibadah Minggu XXIII Dung Trinitatis (08-Nov-2026) – BTK",
@@ -3562,8 +3566,7 @@
         "https://drive.google.com/file/d/17miy6_vTRF3K25Ztav1wBtQJxqiOZspe/preview"
       ],
       "sourcePath": "warta-acara/2026/11_November/08/Ibadah Minggu XXIII Dung Trinitatis (08-Nov-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=17miy6_vTRF3K25Ztav1wBtQJxqiOZspe&usp=drive_fs\"",
-      "sourceBlobSha": "9d981efc98c7003fc84daa55441f1c817c39e98a"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=17miy6_vTRF3K25Ztav1wBtQJxqiOZspe&usp=drive_fs\""
     },
     {
       "id": 2069,
@@ -3575,6 +3578,7 @@
       "modified": "2026-11-08T00:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/11_November/08",
@@ -3597,6 +3601,7 @@
       ],
       "tags": [],
       "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/images/nama-nama-minggu-dan-pesta-peringatan-di-gereja-hkbp-opd3c1b885.webp",
       "excerpt": "Ibadah Minggu XXIII Setelah Trinitatis (08-Nov-2026) – ID",
@@ -3609,8 +3614,7 @@
         "https://drive.google.com/file/d/1hom5xzaayrYPQYPpnIA5cwQRnWdTmNYR/preview"
       ],
       "sourcePath": "warta-acara/2026/11_November/08/Ibadah Minggu XXIII Setelah Trinitatis (08-Nov-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1hom5xzaayrYPQYPpnIA5cwQRnWdTmNYR&usp=drive_fs\"",
-      "sourceBlobSha": "03561a7f6c6759914142a79afbb68ecfd1e4c891"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1hom5xzaayrYPQYPpnIA5cwQRnWdTmNYR&usp=drive_fs\""
     },
     {
       "id": 840409661,
@@ -3749,6 +3753,7 @@
       "modified": "2026-10-31T17:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/31",
@@ -3771,6 +3776,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XXII Dung Trinitatis (01-Nov-2026) – BTK",
@@ -3783,8 +3789,7 @@
         "https://drive.google.com/file/d/1kIR9e4Q1r5BhvNcPCE-BxFBfQRqVQ2Jx/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/31/Ibadah Minggu XXII Dung Trinitatis (01-Nov-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1kIR9e4Q1r5BhvNcPCE-BxFBfQRqVQ2Jx&usp=drive_fs\"",
-      "sourceBlobSha": "4ff47c4f31f20c7323b01005e3147b037e4541bd"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1kIR9e4Q1r5BhvNcPCE-BxFBfQRqVQ2Jx&usp=drive_fs\""
     },
     {
       "id": 2061,
@@ -3796,6 +3801,7 @@
       "modified": "2026-10-31T17:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/31",
@@ -3818,6 +3824,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XXII Setelah Trinitatis (01-Nov-2026) – ID",
@@ -3830,8 +3837,7 @@
         "https://drive.google.com/file/d/1uR6NJ6uclRK58GC9S4fYewg0Q2UiNIMg/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/31/Ibadah Minggu XXII Setelah Trinitatis (01-Nov-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1uR6NJ6uclRK58GC9S4fYewg0Q2UiNIMg&usp=drive_fs\"",
-      "sourceBlobSha": "0d9fcd3047f9b03607a073dee0b79b7bdbceb06f"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1uR6NJ6uclRK58GC9S4fYewg0Q2UiNIMg&usp=drive_fs\""
     },
     {
       "id": 2043,
