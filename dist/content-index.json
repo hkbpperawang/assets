@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:52:15.645Z",
+  "generatedAt": "2026-12-21T05:52:22.341Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 162,
   "artikelFolders": [
@@ -3893,6 +3893,7 @@
       "modified": "2026-10-25T03:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/25",
@@ -3915,6 +3916,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XXI Dung Trinitatis (25-Okt-2026) – BTK",
@@ -3927,8 +3929,7 @@
         "https://drive.google.com/file/d/1zcaSfsj-qiV4HzMacu9jfTsG30ju1VIu/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/25/Ibadah Minggu XXI Dung Trinitatis (25-Okt-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zcaSfsj-qiV4HzMacu9jfTsG30ju1VIu&usp=drive_fs\"",
-      "sourceBlobSha": "75e36d2624290e07d5cc5f3325efe74c11709634"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zcaSfsj-qiV4HzMacu9jfTsG30ju1VIu&usp=drive_fs\""
     },
     {
       "id": 2045,
@@ -3940,6 +3941,7 @@
       "modified": "2026-10-25T03:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/25",
@@ -3962,6 +3964,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XXI Setelah Trinitatis (25-Okt-2026) – ID",
@@ -3974,8 +3977,7 @@
         "https://drive.google.com/file/d/1XLIks-E3bMgGxrkgq7i1GCfPwivCeTh3/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/25/Ibadah Minggu XXI Setelah Trinitatis (25-Okt-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1XLIks-E3bMgGxrkgq7i1GCfPwivCeTh3&usp=drive_fs\"",
-      "sourceBlobSha": "493ed132defd74c60aa0311196458525b0386cb3"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1XLIks-E3bMgGxrkgq7i1GCfPwivCeTh3&usp=drive_fs\""
     },
     {
       "id": 2023,
@@ -4031,6 +4033,7 @@
       "modified": "2026-10-18T01:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/18",
@@ -4053,6 +4056,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XX Dung Trinitatis (18-Okt-2026) – BTK",
@@ -4065,8 +4069,7 @@
         "https://drive.google.com/file/d/1Hp4q2xHRuUfAh0mAdnh5WWkgXdr64BJT/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/18/Ibadah Minggu XX Dung Trinitatis (18-Okt-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1Hp4q2xHRuUfAh0mAdnh5WWkgXdr64BJT&usp=drive_fs\"",
-      "sourceBlobSha": "42e1400293d66f5331e9f637946564d169577857"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1Hp4q2xHRuUfAh0mAdnh5WWkgXdr64BJT&usp=drive_fs\""
     },
     {
       "id": 2025,
@@ -4078,6 +4081,7 @@
       "modified": "2026-10-18T01:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/18",
@@ -4100,6 +4104,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XX Setelah Trinitatis (18-Okt-2026) – ID",
@@ -4112,8 +4117,7 @@
         "https://drive.google.com/file/d/1waEx5710PVISv8u9o0KoJ4HDv7z5iR1r/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/18/Ibadah Minggu XX Setelah Trinitatis (18-Okt-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1waEx5710PVISv8u9o0KoJ4HDv7z5iR1r&usp=drive_fs\"",
-      "sourceBlobSha": "6d3557dd17340b86cbdc379a037170b05976c5b1"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1waEx5710PVISv8u9o0KoJ4HDv7z5iR1r&usp=drive_fs\""
     },
     {
       "id": 127377682,
@@ -4213,6 +4217,7 @@
       "modified": "2026-10-10T20:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/10",
@@ -4235,6 +4240,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XIX Dung Trinitatis (11-Okt-2026) – BTK",
@@ -4247,8 +4253,7 @@
         "https://drive.google.com/file/d/1MazVbDTfuCt7BPH1Q2JRvRfUl78c4OIX/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/10/Ibadah Minggu XIX Dung Trinitatis (11-Okt-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1MazVbDTfuCt7BPH1Q2JRvRfUl78c4OIX&usp=drive_fs\"",
-      "sourceBlobSha": "d1fd6e4b107a22991b7e782745ff26f38a72447d"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1MazVbDTfuCt7BPH1Q2JRvRfUl78c4OIX&usp=drive_fs\""
     },
     {
       "id": 1971,
@@ -4260,6 +4265,7 @@
       "modified": "2026-10-10T20:01:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/10",
@@ -4282,6 +4288,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XIX Setelah Trinitatis (11-Okt-2026) – ID",
@@ -4294,8 +4301,7 @@
         "https://drive.google.com/file/d/1DVJ-9_MiOuBBx-G4lOT3EnW2gsVSMBKk/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/10/Ibadah Minggu XIX Setelah Trinitatis (11-Okt-2026) – ID.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1DVJ-9_MiOuBBx-G4lOT3EnW2gsVSMBKk&usp=drive_fs\"",
-      "sourceBlobSha": "567f494c962868080f6bd86104b5e422f0ce9600"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1DVJ-9_MiOuBBx-G4lOT3EnW2gsVSMBKk&usp=drive_fs\""
     },
     {
       "id": 1942,
@@ -4307,6 +4313,7 @@
       "modified": "2026-10-03T16:02:00+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/10_Oktober/03",
@@ -4329,6 +4336,7 @@
       ],
       "tags": [],
       "author": "HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
       "excerpt": "Ibadah Minggu XVIII Dung Trinitatis + Pesta Gotilon (04-Okt-2026) – BTK",
@@ -4341,8 +4349,7 @@
         "https://drive.google.com/file/d/13u_zI9NF3bTDM6rJUri_qzjyXatRpwd5/preview"
       ],
       "sourcePath": "warta-acara/2026/10_Oktober/03/Ibadah Minggu XVIII Dung Trinitatis + Pesta Gotilon (04-Okt-2026) – BTK.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=13u_zI9NF3bTDM6rJUri_qzjyXatRpwd5&usp=drive_fs\"",
-      "sourceBlobSha": "f5217242a43d2ecd1395f614e8ab4875a3cf26aa"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=13u_zI9NF3bTDM6rJUri_qzjyXatRpwd5&usp=drive_fs\""
     },
     {
       "id": 1945,
