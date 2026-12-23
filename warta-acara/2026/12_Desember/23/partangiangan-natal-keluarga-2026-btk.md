@@ -2,9 +2,9 @@
 id: 23377491
 slug: "partangiangan-natal-keluarga-2026-btk"
 title: "Partangiangan Natal Keluarga 2026"
-post_date: "2026-12-23 20:11:00"
+post_date: "2026-12-23 20:10:00"
 created_at: "2026-12-23 20:05:16"
-modified: "2026-12-23 20:05:45"
+modified: "2026-12-23 20:08:13"
 post_excerpt: "Partangiangan Natal Keluarga HKBP Perawang, Rabu 23 Desember 2026, topik Panondang di Tonga ni Haholomon (Johannes 1:5)."
 post_status: "schedule"
 type: "post"
