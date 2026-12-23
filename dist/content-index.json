@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:03:53.343Z",
+  "generatedAt": "2026-12-23T14:04:04.328Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 167,
   "artikelFolders": [
@@ -1100,6 +1100,7 @@
       "modified": "2026-12-23T20:17:55+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/23",
@@ -1143,7 +1144,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/23/partangiangan-natal-keluarga-2026-btk.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1sIz4YMiTgp3_PvQelHSqIhbTbLGSmXP_&usp=drive_fs\"",
-      "sourceBlobSha": "c8a77731f11dbda1ebb65c98b29745b1228aaf55"
+      "sourceBlobSha": "26e332ad873f5c5b63007785bfafb0c3e282b7c3"
     },
     {
       "id": 653591989,
