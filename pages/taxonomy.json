@@ -440,6 +440,46 @@
       {
         "slug": "penghargaan-akademis",
         "name": "penghargaan-akademis"
+      },
+      {
+        "slug": "2-samuel-7",
+        "name": "2-samuel-7"
+      },
+      {
+        "slug": "takhta-daud",
+        "name": "takhta-daud"
+      },
+      {
+        "slug": "kesetiaan-tuhan",
+        "name": "kesetiaan-tuhan"
+      },
+      {
+        "slug": "renungan-kristen",
+        "name": "renungan-kristen"
+      },
+      {
+        "slug": "1-tesalonika",
+        "name": "1-tesalonika"
+      },
+      {
+        "slug": "pengharapan-kekal",
+        "name": "pengharapan-kekal"
+      },
+      {
+        "slug": "keselamatan",
+        "name": "keselamatan"
+      },
+      {
+        "slug": "mazmur-85",
+        "name": "mazmur-85"
+      },
+      {
+        "slug": "renungan-natal",
+        "name": "renungan-natal"
+      },
+      {
+        "slug": "pengharapan",
+        "name": "pengharapan"
       }
     ]
   },
@@ -563,6 +603,14 @@
         "parentSlug": "natal",
         "createsFolder": false,
         "wpId": 71
+      },
+      {
+        "slug": "b-indonesia-tahun-baru",
+        "name": "B. Indonesia",
+        "parentSlug": "tahun-baru",
+        "createsFolder": false,
+        "updatedAt": "2026-12-23T15:40:53.037Z",
+        "wpId": 94
       }
     ],
     "tags": [
@@ -673,6 +721,62 @@
       {
         "slug": "natal",
         "name": "natal"
+      },
+      {
+        "slug": "pesta-natal",
+        "name": "pesta-natal"
+      },
+      {
+        "slug": "tata-acara",
+        "name": "tata-acara"
+      },
+      {
+        "slug": "hkbp",
+        "name": "hkbp"
+      },
+      {
+        "slug": "perawang",
+        "name": "perawang"
+      },
+      {
+        "slug": "malam-natal",
+        "name": "malam-natal"
+      },
+      {
+        "slug": "natal-keluarga",
+        "name": "natal-keluarga"
+      },
+      {
+        "slug": "ama-ina",
+        "name": "ama-ina"
+      },
+      {
+        "slug": "minggu",
+        "name": "minggu"
+      },
+      {
+        "slug": "natal-naposo",
+        "name": "natal-naposo"
+      },
+      {
+        "slug": "naposobulung",
+        "name": "naposobulung"
+      },
+      {
+        "slug": "natal-remaja",
+        "name": "natal-remaja"
+      },
+      {
+        "slug": "ibadah-advent",
+        "name": "ibadah-advent"
+      },
+      {
+        "slug": "ibadah-natal",
+        "name": "ibadah-natal"
+      },
+      {
+        "slug": "gereja-hkbp",
+        "name": "gereja-hkbp"
       }
     ]
   },
@@ -747,7 +851,7 @@
       "verified": true
     }
   ],
-  "lastCategoryId": 93,
+  "lastCategoryId": 94,
   "sectionSettings": {
     "warta": {
       "defaultCoverUrl": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
