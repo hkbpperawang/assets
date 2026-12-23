@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:17:56.627Z",
+  "generatedAt": "2026-12-23T13:19:36.718Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 167,
   "artikelFolders": [
@@ -839,7 +839,7 @@
       "worshipDate": "2026-12-25",
       "date": "2026-12-24T23:00:00+07:00",
       "createdAt": "2026-12-17T14:10:12+07:00",
-      "modified": "2026-12-23T20:04:52+07:00",
+      "modified": "2026-12-23T20:19:35+07:00",
       "status": "schedule",
       "featured": false,
       "format": "artikel",
@@ -884,7 +884,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/25/Tata Acara Pesta Natal I 2026.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs\"",
-      "sourceBlobSha": "b7580ab199af7d3e2537233ab356e7c9dd01b8be"
+      "sourceBlobSha": "d33b695b098e3c15c67ddfe26d217911c4297bb6"
     },
     {
       "id": 279049897,
