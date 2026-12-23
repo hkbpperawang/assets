@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:08:15.018Z",
+  "generatedAt": "2026-12-23T13:17:42.819Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 167,
   "artikelFolders": [
@@ -1039,10 +1039,11 @@
       "id": 653591989,
       "slug": "tata-acara-natal-keluarga-2026-id",
       "title": "Tata Acara Natal Keluarga 2026",
+      "worshipDate": "2026-12-23",
       "date": "2026-12-23T20:09:00+07:00",
       "createdAt": "2026-12-23T20:05:06+07:00",
-      "modified": "2026-12-23T20:07:59+07:00",
-      "status": "schedule",
+      "modified": "2026-12-23T20:17:41+07:00",
+      "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
@@ -1086,7 +1087,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/23/tata-acara-natal-keluarga-2026-id.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi&usp=drive_fs\"",
-      "sourceBlobSha": "c1e72c3c3d9e5e3c112313c6606bbe2d79a92b46"
+      "sourceBlobSha": "b72587c077ad242acbf2a83ca3b13b54018188bc"
     },
     {
       "id": 822091538,
