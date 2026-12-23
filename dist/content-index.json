@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:40:55.827Z",
+  "generatedAt": "2026-12-23T15:41:16.524Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 167,
   "artikelFolders": [
@@ -684,6 +684,14 @@
           "createsFolder": false,
           "updatedAt": "2026-12-23T15:40:53.037Z",
           "wpId": 94
+        },
+        {
+          "slug": "b-batak-tahun-baru",
+          "name": "B. Batak",
+          "parentSlug": "tahun-baru",
+          "createsFolder": false,
+          "updatedAt": "2026-12-23T15:41:13.549Z",
+          "wpId": 95
         }
       ],
       "tags": [
@@ -924,7 +932,7 @@
         "verified": true
       }
     ],
-    "lastCategoryId": 94,
+    "lastCategoryId": 95,
     "sectionSettings": {
       "warta": {
         "defaultCoverUrl": "https://cdn.hkbpperawang.org/assets/uploads/logo-hkbp.webp",
