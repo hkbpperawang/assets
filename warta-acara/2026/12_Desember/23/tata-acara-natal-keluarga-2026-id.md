@@ -11,6 +11,7 @@ post_status: "publish"
 type: "post"
 format: "artikel"
 author: "Tim Multimedia"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-keluarga-2026-1c39269b4ce02f4621ad7f54610babb8db3ec5e3c3095487ba1a7d387688a682.webp"
     author: "Tim Multimedia"
