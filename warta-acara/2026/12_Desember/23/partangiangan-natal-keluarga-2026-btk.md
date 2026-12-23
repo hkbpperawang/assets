@@ -11,6 +11,7 @@ post_status: "publish"
 type: "post"
 format: "artikel"
 author: "Tim Multimedia"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-partangiangan-natal-keluarga-2026-btk-1046acd9cba0085638b843e35046f4989b28e6374375d7ac5d71208964a86859.webp"
     author: "Tim Multimedia"
