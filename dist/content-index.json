@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:05:18.996Z",
+  "generatedAt": "2026-12-23T13:05:35.746Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 167,
   "artikelFolders": [
@@ -982,6 +982,59 @@
       "sourceBlobSha": "194ffba9ffbe536030f421161a614a7cc9bbd9f9"
     },
     {
+      "id": 653591989,
+      "slug": "tata-acara-natal-keluarga-2026-id",
+      "title": "Tata Acara Natal Keluarga 2026",
+      "date": "2026-12-23T20:10:00+07:00",
+      "createdAt": "2026-12-23T20:05:06+07:00",
+      "modified": "2026-12-23T20:05:33+07:00",
+      "status": "schedule",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/23",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-natal-keluarga-2026-id",
+      "categorySlug": "tata-acara",
+      "categories": [
+        33,
+        32,
+        72
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal",
+        "b-indonesia-natal"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal",
+        "B. Indonesia"
+      ],
+      "tags": [
+        "natal",
+        "natal-keluarga",
+        "tata-acara",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-keluarga-2026-1c39269b4ce02f4621ad7f54610babb8db3ec5e3c3095487ba1a7d387688a682.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-keluarga-2026-1c39269b4ce02f4621ad7f54610babb8db3ec5e3c3095487ba1a7d387688a682.webp",
+      "excerpt": "Tata Acara Ibadah Natal Keluarga HKBP Perawang, Rabu 23 Desember 2026, tema Terang di Tengah Kegelapan (Yohanes 1:5).",
+      "seoTitle": "Tata Acara Natal Keluarga 2026 di HKBP Perawang",
+      "seoDesc": "Tata Acara Ibadah Natal Keluarga HKBP Perawang, Rabu 23 Desember 2026, tema Terang di Tengah Kegelapan (Yohanes 1:5).",
+      "seoTarget": "Tata Acara Natal Keluarga 2026",
+      "pdfUrl": "https://drive.google.com/open?id=1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi&usp=drive_fs",
+      "driveId": "1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi",
+      "embeds": [
+        "https://drive.google.com/file/d/1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/23/tata-acara-natal-keluarga-2026-id.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi&usp=drive_fs\"",
+      "sourceBlobSha": "21e43359de3b7ca394018fbc137b0ccada6813d5"
+    },
+    {
       "id": 23377491,
       "slug": "partangiangan-natal-keluarga-2026-btk",
       "title": "Partangiangan Natal Keluarga 2026",
@@ -1034,59 +1087,6 @@
       "sourcePath": "warta-acara/2026/12_Desember/23/partangiangan-natal-keluarga-2026-btk.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1sIz4YMiTgp3_PvQelHSqIhbTbLGSmXP_&usp=drive_fs\"",
       "sourceBlobSha": "6804574476efaf3bdd5d67f24d856c8241dba02c"
-    },
-    {
-      "id": 653591989,
-      "slug": "tata-acara-natal-keluarga-2026-id",
-      "title": "Tata Acara Natal Keluarga 2026",
-      "date": "2026-12-23T20:05:04+07:00",
-      "createdAt": "2026-12-23T20:05:06+07:00",
-      "modified": "2026-12-23T20:05:06+07:00",
-      "status": "draft",
-      "featured": false,
-      "format": "artikel",
-      "section": "warta",
-      "storageFolder": "2026/12_Desember/23",
-      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-natal-keluarga-2026-id",
-      "categorySlug": "tata-acara",
-      "categories": [
-        33,
-        32,
-        72
-      ],
-      "categorySlugs": [
-        "tata-acara",
-        "natal",
-        "b-indonesia-natal"
-      ],
-      "categoryNames": [
-        "Tata Acara",
-        "Natal",
-        "B. Indonesia"
-      ],
-      "tags": [
-        "natal",
-        "natal-keluarga",
-        "tata-acara",
-        "hkbp",
-        "perawang"
-      ],
-      "author": "Tim Multimedia",
-      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-keluarga-2026-1c39269b4ce02f4621ad7f54610babb8db3ec5e3c3095487ba1a7d387688a682.webp",
-      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-natal-keluarga-2026-1c39269b4ce02f4621ad7f54610babb8db3ec5e3c3095487ba1a7d387688a682.webp",
-      "excerpt": "Tata Acara Ibadah Natal Keluarga HKBP Perawang, Rabu 23 Desember 2026, tema Terang di Tengah Kegelapan (Yohanes 1:5).",
-      "seoTitle": "Tata Acara Natal Keluarga 2026 di HKBP Perawang",
-      "seoDesc": "Tata Acara Ibadah Natal Keluarga HKBP Perawang, Rabu 23 Desember 2026, tema Terang di Tengah Kegelapan (Yohanes 1:5).",
-      "seoTarget": "Tata Acara Natal Keluarga 2026",
-      "pdfUrl": "https://drive.google.com/open?id=1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi&usp=drive_fs",
-      "driveId": "1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi",
-      "embeds": [
-        "https://drive.google.com/file/d/1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi/preview"
-      ],
-      "sourcePath": "warta-acara/2026/12_Desember/23/tata-acara-natal-keluarga-2026-id.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi&usp=drive_fs\"",
-      "sourceBlobSha": "cd6ad71de927f629615f41353643997f7c1e011c"
     },
     {
       "id": 822091538,
