@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T15:49:20.894Z",
+  "generatedAt": "2026-12-23T15:49:46.828Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 169,
   "artikelFolders": [
@@ -945,6 +945,59 @@
   },
   "posts": [
     {
+      "id": 356174331,
+      "slug": "tata-acara-tahun-baru-keluarga-2027-id",
+      "title": "Tata Acara Tahun Baru Keluarga 2027",
+      "worshipDate": "2027-01-01",
+      "date": "2026-12-27T15:00:00+07:00",
+      "createdAt": "2026-12-23T22:49:07+07:00",
+      "modified": "2026-12-23T22:49:45+07:00",
+      "status": "schedule",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2027/01_Januari/01",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-tahun-baru-keluarga-2027-id",
+      "categorySlug": "tata-acara",
+      "categories": [
+        33,
+        23,
+        94
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "tahun-baru",
+        "b-indonesia-tahun-baru"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Tahun Baru",
+        "B. Indonesia"
+      ],
+      "tags": [
+        "tahun-baru",
+        "tata-acara",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-tahun-baru-keluarga-2027-id-32c288b7fedf352ded82f7d24777576fbef83044cb30f956f6dbcab0c4caa393.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-tahun-baru-keluarga-2027-id-32c288b7fedf352ded82f7d24777576fbef83044cb30f956f6dbcab0c4caa393.webp",
+      "excerpt": "Tata Acara Ibadah Tahun Baru Keluarga HKBP Perawang, Jumat 1 Januari 2027 pukul 00.00 WIB, topik Menaruh Harapan pada Tuhan (Yeremia 17:7-8).",
+      "seoTitle": "Tata Acara Tahun Baru Keluarga 2027 di HKBP Perawang",
+      "seoDesc": "Tata Acara Ibadah Tahun Baru Keluarga HKBP Perawang, Jumat 1 Januari 2027 pukul 00.00 WIB, topik Menaruh Harapan pada Tuhan (Yeremia 17:7-8).",
+      "seoTarget": "Tata Acara Tahun Baru Keluarga 2027",
+      "pdfUrl": "https://drive.google.com/open?id=1cvH-_LJw56NXQKtvMS66ZgE1INoxKgLQ&usp=drive_fs",
+      "driveId": "1cvH-_LJw56NXQKtvMS66ZgE1INoxKgLQ",
+      "embeds": [
+        "https://drive.google.com/file/d/1cvH-_LJw56NXQKtvMS66ZgE1INoxKgLQ/preview"
+      ],
+      "sourcePath": "warta-acara/2027/01_Januari/01/tata-acara-tahun-baru-keluarga-2027-id.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1cvH-_LJw56NXQKtvMS66ZgE1INoxKgLQ&usp=drive_fs\"",
+      "sourceBlobSha": "f5579e0f0662c739389a7aed4766aebce6127779"
+    },
+    {
       "id": 279049897,
       "slug": "parturena-pesta-parjolo-natal-2026-btk",
       "title": "Parturena Pesta Parjolo Natal 2026",
@@ -1146,59 +1199,6 @@
       "sourcePath": "warta-acara/2027/01_Januari/01/partangiangan-taon-baru-keluarga-2027-btk.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1jjNoMBsmALcY-6f5jyhUZXaQ-aVNvPGC&usp=drive_fs\"",
       "sourceBlobSha": "9b583aad3117c4f31626875fe9314110e843b268"
-    },
-    {
-      "id": 356174331,
-      "slug": "tata-acara-tahun-baru-keluarga-2027-id",
-      "title": "Tata Acara Tahun Baru Keluarga 2027",
-      "worshipDate": "2027-01-01",
-      "date": "2026-12-23T22:49:05+07:00",
-      "createdAt": "2026-12-23T22:49:07+07:00",
-      "modified": "2026-12-23T22:49:07+07:00",
-      "status": "draft",
-      "featured": false,
-      "format": "artikel",
-      "section": "warta",
-      "storageFolder": "2027/01_Januari/01",
-      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-tahun-baru-keluarga-2027-id",
-      "categorySlug": "tata-acara",
-      "categories": [
-        33,
-        23,
-        94
-      ],
-      "categorySlugs": [
-        "tata-acara",
-        "tahun-baru",
-        "b-indonesia-tahun-baru"
-      ],
-      "categoryNames": [
-        "Tata Acara",
-        "Tahun Baru",
-        "B. Indonesia"
-      ],
-      "tags": [
-        "tahun-baru",
-        "tata-acara",
-        "hkbp",
-        "perawang"
-      ],
-      "author": "Tim Multimedia",
-      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-tahun-baru-keluarga-2027-id-32c288b7fedf352ded82f7d24777576fbef83044cb30f956f6dbcab0c4caa393.webp",
-      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-tahun-baru-keluarga-2027-id-32c288b7fedf352ded82f7d24777576fbef83044cb30f956f6dbcab0c4caa393.webp",
-      "excerpt": "Tata Acara Ibadah Tahun Baru Keluarga HKBP Perawang, Jumat 1 Januari 2027 pukul 00.00 WIB, topik Menaruh Harapan pada Tuhan (Yeremia 17:7-8).",
-      "seoTitle": "Tata Acara Tahun Baru Keluarga 2027 di HKBP Perawang",
-      "seoDesc": "Tata Acara Ibadah Tahun Baru Keluarga HKBP Perawang, Jumat 1 Januari 2027 pukul 00.00 WIB, topik Menaruh Harapan pada Tuhan (Yeremia 17:7-8).",
-      "seoTarget": "Tata Acara Tahun Baru Keluarga 2027",
-      "pdfUrl": "https://drive.google.com/open?id=1cvH-_LJw56NXQKtvMS66ZgE1INoxKgLQ&usp=drive_fs",
-      "driveId": "1cvH-_LJw56NXQKtvMS66ZgE1INoxKgLQ",
-      "embeds": [
-        "https://drive.google.com/file/d/1cvH-_LJw56NXQKtvMS66ZgE1INoxKgLQ/preview"
-      ],
-      "sourcePath": "warta-acara/2027/01_Januari/01/tata-acara-tahun-baru-keluarga-2027-id.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1cvH-_LJw56NXQKtvMS66ZgE1INoxKgLQ&usp=drive_fs\"",
-      "sourceBlobSha": "6a52c17272d725235887e1d4b3afc2df63560c6e"
     },
     {
       "id": 805445841,
