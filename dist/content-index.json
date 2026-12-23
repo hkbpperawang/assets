@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:03:08.583Z",
+  "generatedAt": "2026-12-23T14:03:53.343Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 167,
   "artikelFolders": [
@@ -1155,6 +1155,7 @@
       "modified": "2026-12-23T20:17:41+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/23",
@@ -1197,7 +1198,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/23/tata-acara-natal-keluarga-2026-id.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1ZTNHvEVliFXuPBK_nUTcUSxb2tWmWuJi&usp=drive_fs\"",
-      "sourceBlobSha": "b72587c077ad242acbf2a83ca3b13b54018188bc"
+      "sourceBlobSha": "2a6dc0fbbe455ae848647681e48c69c2fe87314e"
     },
     {
       "id": 822091538,
