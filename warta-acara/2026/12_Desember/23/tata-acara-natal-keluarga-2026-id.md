@@ -2,9 +2,9 @@
 id: 653591989
 slug: "tata-acara-natal-keluarga-2026-id"
 title: "Tata Acara Natal Keluarga 2026"
-post_date: "2026-12-23 20:10:00"
+post_date: "2026-12-23 20:09:00"
 created_at: "2026-12-23 20:05:06"
-modified: "2026-12-23 20:05:33"
+modified: "2026-12-23 20:07:59"
 post_excerpt: "Tata Acara Ibadah Natal Keluarga HKBP Perawang, Rabu 23 Desember 2026, tema Terang di Tengah Kegelapan (Yohanes 1:5)."
 post_status: "schedule"
 type: "post"
