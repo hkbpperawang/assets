@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:20:59.795Z",
+  "generatedAt": "2026-12-24T14:21:25.922Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 170,
   "artikelFolders": [
@@ -1092,6 +1092,61 @@
       "sourceBlobSha": "f5d4afd024b53923c003dc44b951ad4824be2d50"
     },
     {
+      "id": 279049897,
+      "slug": "parturena-pesta-parjolo-natal-2026-btk",
+      "title": "Parturena Pesta Parjolo Natal 2026",
+      "worshipDate": "2026-12-25",
+      "date": "2026-12-24T21:21:00+07:00",
+      "createdAt": "2026-12-17T14:10:54+07:00",
+      "modified": "2026-12-24T21:21:24+07:00",
+      "status": "publish",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/25",
+      "link": "https://www.hkbpperawang.org/warta-acara/parturena-pesta-parjolo-natal-2026-btk",
+      "categorySlug": "warta-acara",
+      "categories": [
+        33,
+        32,
+        19
+      ],
+      "categorySlugs": [
+        "tata-acara",
+        "natal",
+        "b-batak"
+      ],
+      "categoryNames": [
+        "Tata Acara",
+        "Natal",
+        "B. Batak"
+      ],
+      "tags": [
+        "natal",
+        "pesta-natal",
+        "tata-acara",
+        "bahasa-batak",
+        "hkbp",
+        "perawang"
+      ],
+      "author": "Tim Redaksi HKBP Perawang",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-pesta-parjolo-natal-2026-e23a55b10c8d2120035c7449637329bdde73c8e231f97d1db40b738f0c3b2ce5.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-pesta-parjolo-natal-2026-e23a55b10c8d2120035c7449637329bdde73c8e231f97d1db40b738f0c3b2ce5.webp",
+      "excerpt": "Parturena Pesta Parjolo Parningotan Ari Hatutubu ni Tuhan Jesus, HKBP Perawang, Jumat 25 Desember 2026, topik Manungkap Marsomba tu Jesus (Mateus 2:1-12).",
+      "seoTitle": "Parturena Pesta Parjolo Natal 2026 di HKBP Perawang",
+      "seoDesc": "Parturena Pesta Parjolo Parningotan Ari Hatutubu ni Tuhan Jesus, HKBP Perawang, Jumat 25 Desember 2026, topik Manungkap Marsomba tu Jesus (Mateus 2:1-12).",
+      "seoTarget": "Parturena Pesta Parjolo Natal 2026",
+      "pdfUrl": "https://drive.google.com/open?id=17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s&usp=drive_fs",
+      "driveId": "17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s",
+      "embeds": [
+        "https://drive.google.com/file/d/17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/25/Parturena Pesta Parjolo Natal 2026.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s&usp=drive_fs\"",
+      "sourceBlobSha": "146dc6348f12a5aba7a97426bcb2a42f649a0f83"
+    },
+    {
       "id": 833986634,
       "slug": "tata-acara-pesta-natal-i-2026-id",
       "title": "Tata Acara Pesta Natal I 2026",
@@ -1144,61 +1199,6 @@
       "sourcePath": "warta-acara/2026/12_Desember/25/Tata Acara Pesta Natal I 2026.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs\"",
       "sourceBlobSha": "dbcdd6377c4d1439a37e9fac9fd0878351d36f8f"
-    },
-    {
-      "id": 279049897,
-      "slug": "parturena-pesta-parjolo-natal-2026-btk",
-      "title": "Parturena Pesta Parjolo Natal 2026",
-      "worshipDate": "2026-12-25",
-      "date": "2026-12-24T09:21:00+07:00",
-      "createdAt": "2026-12-17T14:10:54+07:00",
-      "modified": "2026-12-24T21:20:03+07:00",
-      "status": "publish",
-      "featured": false,
-      "format": "artikel",
-      "section": "warta",
-      "storageFolder": "2026/12_Desember/25",
-      "link": "https://www.hkbpperawang.org/warta-acara/parturena-pesta-parjolo-natal-2026-btk",
-      "categorySlug": "warta-acara",
-      "categories": [
-        33,
-        32,
-        19
-      ],
-      "categorySlugs": [
-        "tata-acara",
-        "natal",
-        "b-batak"
-      ],
-      "categoryNames": [
-        "Tata Acara",
-        "Natal",
-        "B. Batak"
-      ],
-      "tags": [
-        "natal",
-        "pesta-natal",
-        "tata-acara",
-        "bahasa-batak",
-        "hkbp",
-        "perawang"
-      ],
-      "author": "Tim Redaksi HKBP Perawang",
-      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-pesta-parjolo-natal-2026-e23a55b10c8d2120035c7449637329bdde73c8e231f97d1db40b738f0c3b2ce5.webp",
-      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-pesta-parjolo-natal-2026-e23a55b10c8d2120035c7449637329bdde73c8e231f97d1db40b738f0c3b2ce5.webp",
-      "excerpt": "Parturena Pesta Parjolo Parningotan Ari Hatutubu ni Tuhan Jesus, HKBP Perawang, Jumat 25 Desember 2026, topik Manungkap Marsomba tu Jesus (Mateus 2:1-12).",
-      "seoTitle": "Parturena Pesta Parjolo Natal 2026 di HKBP Perawang",
-      "seoDesc": "Parturena Pesta Parjolo Parningotan Ari Hatutubu ni Tuhan Jesus, HKBP Perawang, Jumat 25 Desember 2026, topik Manungkap Marsomba tu Jesus (Mateus 2:1-12).",
-      "seoTarget": "Parturena Pesta Parjolo Natal 2026",
-      "pdfUrl": "https://drive.google.com/open?id=17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s&usp=drive_fs",
-      "driveId": "17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s",
-      "embeds": [
-        "https://drive.google.com/file/d/17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s/preview"
-      ],
-      "sourcePath": "warta-acara/2026/12_Desember/25/Parturena Pesta Parjolo Natal 2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s&usp=drive_fs\"",
-      "sourceBlobSha": "112eff1e13ced30a16fcfdf88f882f4d7934f514"
     },
     {
       "id": 20567191,
