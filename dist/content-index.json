@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:00:08.528Z",
+  "generatedAt": "2026-12-24T14:19:27.557Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 170,
   "artikelFolders": [
@@ -1148,18 +1148,18 @@
     },
     {
       "id": 833986634,
-      "slug": "tata-acara-pesta-natal-i-2026",
+      "slug": "tata-acara-pesta-natal-i-2026-id",
       "title": "Tata Acara Pesta Natal I 2026",
       "worshipDate": "2026-12-25",
-      "date": "2026-12-24T23:00:00+07:00",
+      "date": "2026-12-24T09:20:00+07:00",
       "createdAt": "2026-12-17T14:10:12+07:00",
-      "modified": "2026-12-23T20:19:35+07:00",
-      "status": "schedule",
+      "modified": "2026-12-24T21:19:25+07:00",
+      "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/25",
-      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-pesta-natal-i-2026",
+      "link": "https://www.hkbpperawang.org/tata-acara/tata-acara-pesta-natal-i-2026-id",
       "categorySlug": "tata-acara",
       "categories": [
         33,
@@ -1198,7 +1198,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/25/Tata Acara Pesta Natal I 2026.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs\"",
-      "sourceBlobSha": "d33b695b098e3c15c67ddfe26d217911c4297bb6"
+      "sourceBlobSha": "1094700ac47528a23414fef2552195971ec203e6"
     },
     {
       "id": 20567191,
