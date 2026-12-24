@@ -1,13 +1,13 @@
 ---
 id: 833986634
-slug: "tata-acara-pesta-natal-i-2026"
+slug: "tata-acara-pesta-natal-i-2026-id"
 title: "Tata Acara Pesta Natal I 2026"
 worship_date: "2026-12-25"
-post_date: "2026-12-24 23:00:00"
+post_date: "2026-12-24 09:20:00"
 created_at: "2026-12-17 14:10:12"
-modified: "2026-12-23 20:19:35"
+modified: "2026-12-24 21:19:25"
 post_excerpt: ""
-post_status: "schedule"
+post_status: "publish"
 type: "post"
 format: "artikel"
 custom_fields:
