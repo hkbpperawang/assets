@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T13:38:06.477Z",
+  "generatedAt": "2026-12-25T13:40:13.512Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 172,
   "artikelFolders": [
@@ -1096,10 +1096,10 @@
       "slug": "parturena-pesta-paduahon-natal-2026-btk",
       "title": "Parturena Pesta Paduahon Natal 2026",
       "worshipDate": "2026-12-26",
-      "date": "2026-12-25T21:00:00+07:00",
+      "date": "2026-12-25T20:40:00+07:00",
       "createdAt": "2026-12-25T20:37:46+07:00",
-      "modified": "2026-12-25T20:38:05+07:00",
-      "status": "schedule",
+      "modified": "2026-12-25T20:40:10+07:00",
+      "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
@@ -1129,7 +1129,7 @@
         "hkbp",
         "perawang"
       ],
-      "author": "Tim Multimedia",
+      "author": "Tim Redaksi HKBP Perawang",
       "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-pesta-paduahon-natal-2026-bbfeee0daa061fcc12c70a8c1ab30ffa282f26b5db5d72d55feaffc12d1e4207.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-pesta-paduahon-natal-2026-bbfeee0daa061fcc12c70a8c1ab30ffa282f26b5db5d72d55feaffc12d1e4207.webp",
@@ -1142,9 +1142,9 @@
       "embeds": [
         "https://drive.google.com/file/d/1E9Tr2dHsGDRhlDe5xtpwmnqvnbbritag/preview"
       ],
-      "sourcePath": "warta-acara/2026/12_Desember/26/parturena-pesta-paduahon-natal-2026-btk.md",
+      "sourcePath": "warta-acara/2026/12_Desember/26/Parturena Pesta Paduahon Natal 2026.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1E9Tr2dHsGDRhlDe5xtpwmnqvnbbritag&usp=drive_fs\"",
-      "sourceBlobSha": "8131288d3f53298f959cb8c1072c394981f9afae"
+      "sourceBlobSha": "f8618ee88a77fee2c2c81f1cbb57b73e4b84c5d6"
     },
     {
       "id": 280889398,
