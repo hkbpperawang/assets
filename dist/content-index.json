@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:00:47.886Z",
+  "generatedAt": "2026-12-25T13:31:12.903Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 171,
   "artikelFolders": [
@@ -1141,6 +1141,7 @@
       "modified": "2026-12-24T21:21:24+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/25",
@@ -1183,8 +1184,7 @@
         "https://drive.google.com/file/d/17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/25/Parturena Pesta Parjolo Natal 2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s&usp=drive_fs\"",
-      "sourceBlobSha": "146dc6348f12a5aba7a97426bcb2a42f649a0f83"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=17vDhd-yB4KtTxzsAw5FWHRSiqb8eiU4s&usp=drive_fs\""
     },
     {
       "id": 833986634,
@@ -1196,6 +1196,7 @@
       "modified": "2026-12-24T21:20:58+07:00",
       "status": "publish",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/25",
@@ -1237,8 +1238,7 @@
         "https://drive.google.com/file/d/1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/25/Tata Acara Pesta Natal I 2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs\"",
-      "sourceBlobSha": "dbcdd6377c4d1439a37e9fac9fd0878351d36f8f"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1zSbFcPrkMLYoHes0bdIdZtQcmoUIqWB4&usp=drive_fs\""
     },
     {
       "id": 20567191,
@@ -1290,6 +1290,7 @@
       "modified": "2026-12-23T21:02:01+07:00",
       "status": "schedule",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/24",
@@ -1331,8 +1332,7 @@
         "https://drive.google.com/file/d/19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/24/Tata Acara Malam Natal 2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk&usp=drive_fs\"",
-      "sourceBlobSha": "b0a7af640009e9a43713709c4f064c695adcb653"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=19sO1IfJ-SpJ5M6RarefPzBrkLTfNo2Nk&usp=drive_fs\""
     },
     {
       "id": 835644051,
@@ -1344,6 +1344,7 @@
       "modified": "2026-12-23T21:03:04+07:00",
       "status": "schedule",
       "featured": false,
+      "isLocked": true,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/24",
@@ -1386,8 +1387,7 @@
         "https://drive.google.com/file/d/1sr8IHdjTDCLLGMdDtK31TJHz859DaZDc/preview"
       ],
       "sourcePath": "warta-acara/2026/12_Desember/24/Parturena Parpunguan Bodari Natal 2026.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1sr8IHdjTDCLLGMdDtK31TJHz859DaZDc&usp=drive_fs\"",
-      "sourceBlobSha": "380e806a2d40791ebfeaa047c932979499fd7a64"
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1sr8IHdjTDCLLGMdDtK31TJHz859DaZDc&usp=drive_fs\""
     },
     {
       "id": 23377491,

@@ -10,6 +10,7 @@ post_excerpt: ""
 post_status: "schedule"
 type: "post"
 format: "artikel"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-malam-natal-2026-8d9b829ed1325dfbd3eb13341b7a2dd8510d5de9f4a876ebe3c952c3ea8eb78d.webp"
     post_format: "artikel"

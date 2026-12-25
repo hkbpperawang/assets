@@ -10,6 +10,7 @@ post_excerpt: ""
 post_status: "publish"
 type: "post"
 format: "artikel"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-pesta-parjolo-natal-2026-e23a55b10c8d2120035c7449637329bdde73c8e231f97d1db40b738f0c3b2ce5.webp"
     post_format: "artikel"

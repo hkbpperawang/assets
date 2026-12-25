@@ -10,6 +10,7 @@ post_excerpt: ""
 post_status: "publish"
 type: "post"
 format: "artikel"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-tata-acara-pesta-natal-i-2026-2c8a3f5a9a1d5a8ca54c0ac0b101004f29df4c79b57a7f76ab9a19e963d70c73.webp"
     post_format: "artikel"

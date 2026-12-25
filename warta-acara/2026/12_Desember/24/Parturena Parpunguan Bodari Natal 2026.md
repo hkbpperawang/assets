@@ -10,6 +10,7 @@ post_excerpt: ""
 post_status: "schedule"
 type: "post"
 format: "artikel"
+is_locked: true
 custom_fields:
     featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-parturena-parpunguan-bodari-natal-2026-c385dfd9f53f5a5da4cc3b2a6e9d0bbe2c04d7f94b05f21886643add6ca062c0.webp"
     post_format: "artikel"
