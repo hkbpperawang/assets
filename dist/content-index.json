@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:06:52.068Z",
+  "generatedAt": "2026-12-26T11:07:05.373Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 175,
   "artikelFolders": [
@@ -1092,6 +1092,60 @@
       "sourceBlobSha": "f421239cbe02ca8e17c0f3cbe47e016b6dff0420"
     },
     {
+      "id": 42229927,
+      "slug": "parmingguon-minggu-dung-ari-natal-btk",
+      "title": "Parmingguon Minggu Dung Ari Natal",
+      "worshipDate": "2026-12-27",
+      "date": "2026-12-26T18:21:00+07:00",
+      "createdAt": "2026-12-26T18:06:23+07:00",
+      "modified": "2026-12-26T18:07:03+07:00",
+      "status": "schedule",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2026/12_Desember/27",
+      "link": "https://www.hkbpperawang.org/warta-acara/parmingguon-minggu-dung-ari-natal-btk",
+      "categorySlug": "warta-acara",
+      "categories": [
+        15,
+        17,
+        19
+      ],
+      "categorySlugs": [
+        "warta-acara",
+        "ibadah-minggu",
+        "b-batak"
+      ],
+      "categoryNames": [
+        "Warta Acara",
+        "Ibadah Minggu",
+        "B. Batak"
+      ],
+      "tags": [
+        "ibadah",
+        "minggu",
+        "hkbp-perawang",
+        "natal",
+        "dung-ari-natal"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-parmingguon-minggu-dung-ari-natal-btk-d996d3c3a926dd1a07aa90c7767964304f22e00dea0e1baa10006688c38eace2.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-parmingguon-minggu-dung-ari-natal-btk-d996d3c3a926dd1a07aa90c7767964304f22e00dea0e1baa10006688c38eace2.webp",
+      "excerpt": "Parturena dohot Tingting Parmingguon Minggu Dung Ari Natal, 27 Desember 2026, Bahasa Batak. Topik: Nunga Diida Matangku Haluaon I (Lukas 2:25-32).",
+      "seoTitle": "Parmingguon Minggu Dung Ari Natal di HKBP Perawang",
+      "seoDesc": "Ikuti Parmingguon Minggu Dung Ari Natal bersama HKBP Perawang, 27 Desember 2026. Topik: Nunga Diida Matangku Haluaon I (Lukas 2:25-32).",
+      "seoTarget": "Parmingguon Minggu Dung Ari Natal",
+      "pdfUrl": "https://drive.google.com/open?id=1daNRrJdbaAs4JT8d-VgU79bPrxjGRypT&usp=drive_fs",
+      "driveId": "1daNRrJdbaAs4JT8d-VgU79bPrxjGRypT",
+      "embeds": [
+        "https://drive.google.com/file/d/1daNRrJdbaAs4JT8d-VgU79bPrxjGRypT/preview"
+      ],
+      "sourcePath": "warta-acara/2026/12_Desember/27/parmingguon-minggu-dung-ari-natal-btk.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1daNRrJdbaAs4JT8d-VgU79bPrxjGRypT&usp=drive_fs\"",
+      "sourceBlobSha": "5dd2763f19ef9fbf85a7b448d529862fed8f580b"
+    },
+    {
       "id": 583094235,
       "slug": "ibadah-minggu-dung-ari-natal-id",
       "title": "Ibadah Minggu Dung Ari Natal",
@@ -1144,60 +1198,6 @@
       "sourcePath": "warta-acara/2026/12_Desember/27/ibadah-minggu-dung-ari-natal-id.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1-N6LJEpCuFov1hi9sSzueE0Z3Vr1xlki&usp=drive_fs\"",
       "sourceBlobSha": "d330f55c033916ad26522aeb09e5efc0c0906c77"
-    },
-    {
-      "id": 42229927,
-      "slug": "parmingguon-minggu-dung-ari-natal-btk",
-      "title": "Parmingguon Minggu Dung Ari Natal",
-      "worshipDate": "2026-12-27",
-      "date": "2026-12-26T18:06:22+07:00",
-      "createdAt": "2026-12-26T18:06:23+07:00",
-      "modified": "2026-12-26T18:06:23+07:00",
-      "status": "draft",
-      "featured": false,
-      "format": "artikel",
-      "section": "warta",
-      "storageFolder": "2026/12_Desember/27",
-      "link": "https://www.hkbpperawang.org/warta-acara/parmingguon-minggu-dung-ari-natal-btk",
-      "categorySlug": "warta-acara",
-      "categories": [
-        15,
-        17,
-        19
-      ],
-      "categorySlugs": [
-        "warta-acara",
-        "ibadah-minggu",
-        "b-batak"
-      ],
-      "categoryNames": [
-        "Warta Acara",
-        "Ibadah Minggu",
-        "B. Batak"
-      ],
-      "tags": [
-        "ibadah",
-        "minggu",
-        "hkbp-perawang",
-        "natal",
-        "dung-ari-natal"
-      ],
-      "author": "Tim Multimedia",
-      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "image": "https://cdn.hkbpperawang.org/assets/2026/cover-parmingguon-minggu-dung-ari-natal-btk-d996d3c3a926dd1a07aa90c7767964304f22e00dea0e1baa10006688c38eace2.webp",
-      "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-parmingguon-minggu-dung-ari-natal-btk-d996d3c3a926dd1a07aa90c7767964304f22e00dea0e1baa10006688c38eace2.webp",
-      "excerpt": "Parturena dohot Tingting Parmingguon Minggu Dung Ari Natal, 27 Desember 2026, Bahasa Batak. Topik: Nunga Diida Matangku Haluaon I (Lukas 2:25-32).",
-      "seoTitle": "Parmingguon Minggu Dung Ari Natal di HKBP Perawang",
-      "seoDesc": "Ikuti Parmingguon Minggu Dung Ari Natal bersama HKBP Perawang, 27 Desember 2026. Topik: Nunga Diida Matangku Haluaon I (Lukas 2:25-32).",
-      "seoTarget": "Parmingguon Minggu Dung Ari Natal",
-      "pdfUrl": "https://drive.google.com/open?id=1daNRrJdbaAs4JT8d-VgU79bPrxjGRypT&usp=drive_fs",
-      "driveId": "1daNRrJdbaAs4JT8d-VgU79bPrxjGRypT",
-      "embeds": [
-        "https://drive.google.com/file/d/1daNRrJdbaAs4JT8d-VgU79bPrxjGRypT/preview"
-      ],
-      "sourcePath": "warta-acara/2026/12_Desember/27/parmingguon-minggu-dung-ari-natal-btk.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1daNRrJdbaAs4JT8d-VgU79bPrxjGRypT&usp=drive_fs\"",
-      "sourceBlobSha": "7c37c0a48876734a12b57ff7e87cda520eead308"
     },
     {
       "id": 670473993,
