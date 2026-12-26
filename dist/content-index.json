@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:07:05.373Z",
+  "generatedAt": "2026-12-26T11:34:53.858Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 175,
   "artikelFolders": [
@@ -1147,18 +1147,18 @@
     },
     {
       "id": 583094235,
-      "slug": "ibadah-minggu-dung-ari-natal-id",
-      "title": "Ibadah Minggu Dung Ari Natal",
+      "slug": "ibadah-minggu-setelah-hari-natal-id",
+      "title": "Ibadah Minggu Setelah Hari Natal",
       "worshipDate": "2026-12-27",
       "date": "2026-12-26T18:20:00+07:00",
       "createdAt": "2026-12-26T18:06:14+07:00",
-      "modified": "2026-12-26T18:06:50+07:00",
-      "status": "schedule",
+      "modified": "2026-12-26T18:34:50+07:00",
+      "status": "publish",
       "featured": false,
       "format": "artikel",
       "section": "warta",
       "storageFolder": "2026/12_Desember/27",
-      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-dung-ari-natal-id",
+      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-setelah-hari-natal-id",
       "categorySlug": "warta-acara",
       "categories": [
         15,
@@ -1182,22 +1182,22 @@
         "natal",
         "dung-ari-natal"
       ],
-      "author": "Tim Multimedia",
+      "author": "Tim Redaksi HKBP Perawang",
       "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
       "image": "https://cdn.hkbpperawang.org/assets/2026/cover-ibadah-minggu-dung-ari-natal-id-b8dc0470e99ec370f85606dde22f43bb6416fce113f8095214d6f84f65bbc21b.webp",
       "rawImage": "https://cdn.hkbpperawang.org/assets/2026/cover-ibadah-minggu-dung-ari-natal-id-b8dc0470e99ec370f85606dde22f43bb6416fce113f8095214d6f84f65bbc21b.webp",
-      "excerpt": "Tata Acara dan Warta Jemaat Ibadah Minggu Dung Ari Natal, 27 Desember 2026, Bahasa Indonesia. Topik: Mataku Telah Melihat Keselamatan (Lukas 2:25-32).",
+      "excerpt": "Ikuti Ibadah Minggu Dung Ari Natal bersama HKBP Perawang, 27 Desember 2026. Topik: Mataku Telah Melihat Keselamatan (Lukas 2:25-32).",
       "seoTitle": "Ibadah Minggu Dung Ari Natal di HKBP Perawang",
       "seoDesc": "Ikuti Ibadah Minggu Dung Ari Natal bersama HKBP Perawang, 27 Desember 2026. Topik: Mataku Telah Melihat Keselamatan (Lukas 2:25-32).",
-      "seoTarget": "Ibadah Minggu Dung Ari Natal",
+      "seoTarget": "Ibadah Minggu Setelah Hari Natal",
       "pdfUrl": "https://drive.google.com/open?id=1-N6LJEpCuFov1hi9sSzueE0Z3Vr1xlki&usp=drive_fs",
       "driveId": "1-N6LJEpCuFov1hi9sSzueE0Z3Vr1xlki",
       "embeds": [
         "https://drive.google.com/file/d/1-N6LJEpCuFov1hi9sSzueE0Z3Vr1xlki/preview"
       ],
-      "sourcePath": "warta-acara/2026/12_Desember/27/ibadah-minggu-dung-ari-natal-id.md",
+      "sourcePath": "warta-acara/2026/12_Desember/27/Ibadah Minggu Setelah Hari Natal.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1-N6LJEpCuFov1hi9sSzueE0Z3Vr1xlki&usp=drive_fs\"",
-      "sourceBlobSha": "d330f55c033916ad26522aeb09e5efc0c0906c77"
+      "sourceBlobSha": "aeb7ca727602c0b079244d5fa2202ae6c31b324c"
     },
     {
       "id": 670473993,
