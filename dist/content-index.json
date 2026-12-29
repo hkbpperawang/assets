@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:29:50.091Z",
+  "generatedAt": "2026-12-29T15:30:11.306Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 180,
   "artikelFolders": [
@@ -989,10 +989,10 @@
       "slug": "parpunguan-bodari-ujung-taon-2026-btk",
       "title": "Parpunguan Bodari Ujung Taon 2026",
       "worshipDate": "2026-12-31",
-      "date": "2026-12-29T22:29:46+07:00",
+      "date": "2026-12-29T22:32:00+07:00",
       "createdAt": "2026-12-29T22:29:47+07:00",
-      "modified": "2026-12-29T22:29:47+07:00",
-      "status": "draft",
+      "modified": "2026-12-29T22:30:09+07:00",
+      "status": "schedule",
       "featured": false,
       "format": "artikel",
       "section": "warta",
@@ -1037,7 +1037,7 @@
       ],
       "sourcePath": "warta-acara/2026/12_Desember/31/parpunguan-bodari-ujung-taon-2026-btk.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=13UjLnQpP7lXFVsoIe6HGQFBMq7wcNcrA&usp=drive_fs\"",
-      "sourceBlobSha": "62b2e09fd81c7d014416449f75106487033c6e3d"
+      "sourceBlobSha": "ffe6e6a303b40e5206b87665e4435e4b1894d2e6"
     },
     {
       "id": 231945552,
