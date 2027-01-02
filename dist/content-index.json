@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-02T10:14:00.418Z",
+  "generatedAt": "2027-01-02T10:14:13.447Z",
   "repo": "hkbpperawang/assets",
-  "totalPosts": 185,
+  "totalPosts": 186,
   "artikelFolders": [
     "bacaan",
     "berita",
@@ -944,6 +944,60 @@
     }
   },
   "posts": [
+    {
+      "id": 810549271,
+      "slug": "parmingguon-minggu-dung-taon-baru-btk",
+      "title": "Parmingguon Minggu Dung Taon Baru",
+      "worshipDate": "2027-01-03",
+      "date": "2027-01-02T17:14:09+07:00",
+      "createdAt": "2027-01-02T17:14:12+07:00",
+      "modified": "2027-01-02T17:14:12+07:00",
+      "status": "draft",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2027/01_Januari/03",
+      "link": "https://www.hkbpperawang.org/warta-acara/parmingguon-minggu-dung-taon-baru-btk",
+      "categorySlug": "warta-acara",
+      "categories": [
+        15,
+        17,
+        19
+      ],
+      "categorySlugs": [
+        "warta-acara",
+        "ibadah-minggu",
+        "b-batak"
+      ],
+      "categoryNames": [
+        "Warta Acara",
+        "Ibadah Minggu",
+        "B. Batak"
+      ],
+      "tags": [
+        "ibadah",
+        "minggu",
+        "hkbp-perawang",
+        "tahun-baru",
+        "dung-taon-baru"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2027/cover-parmingguon-minggu-dung-taon-baru-btk-5b3975ced52f980f0c29b7beb2cb4a66aae94b27007b814c08bb6bf9b5f16cb8.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2027/cover-parmingguon-minggu-dung-taon-baru-btk-5b3975ced52f980f0c29b7beb2cb4a66aae94b27007b814c08bb6bf9b5f16cb8.webp",
+      "excerpt": "Parturena dohot Tingting Parmingguon Minggu Dung Taon Baru, 3 Januari 2027, Bahasa Batak. Topik: Mandok Mauliate tu Debata sian Nasa Roha (Psalmen 147:1-11).",
+      "seoTitle": "Parmingguon Minggu Dung Taon Baru di HKBP Perawang",
+      "seoDesc": "Ikuti Parmingguon Minggu Dung Taon Baru bersama HKBP Perawang, 3 Januari 2027. Topik: Mandok Mauliate tu Debata sian Nasa Roha (Psalmen 147:1-11).",
+      "seoTarget": "Parmingguon Minggu Dung Taon Baru",
+      "pdfUrl": "https://drive.google.com/open?id=1eFOgauHIPIwZpPn6dh8AfSHCrLtAIJ8A&usp=drive_fs",
+      "driveId": "1eFOgauHIPIwZpPn6dh8AfSHCrLtAIJ8A",
+      "embeds": [
+        "https://drive.google.com/file/d/1eFOgauHIPIwZpPn6dh8AfSHCrLtAIJ8A/preview"
+      ],
+      "sourcePath": "warta-acara/2027/01_Januari/03/parmingguon-minggu-dung-taon-baru-btk.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1eFOgauHIPIwZpPn6dh8AfSHCrLtAIJ8A&usp=drive_fs\"",
+      "sourceBlobSha": "22ad37c9be5222a999decd7254a19cfd19543442"
+    },
     {
       "id": 808338729,
       "slug": "ibadah-minggu-setelah-tahun-baru-id",
