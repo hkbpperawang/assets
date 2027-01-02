@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:14:27.458Z",
+  "generatedAt": "2027-01-02T10:15:57.911Z",
   "repo": "hkbpperawang/assets",
   "totalPosts": 187,
   "artikelFolders": [
@@ -945,6 +945,60 @@
   },
   "posts": [
     {
+      "id": 808338729,
+      "slug": "ibadah-minggu-setelah-tahun-baru-id",
+      "title": "Ibadah Minggu Setelah Tahun Baru",
+      "worshipDate": "2027-01-03",
+      "date": "2027-01-02T17:17:00+07:00",
+      "createdAt": "2027-01-02T17:13:58+07:00",
+      "modified": "2027-01-02T17:15:56+07:00",
+      "status": "schedule",
+      "featured": false,
+      "format": "artikel",
+      "section": "warta",
+      "storageFolder": "2027/01_Januari/03",
+      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-setelah-tahun-baru-id",
+      "categorySlug": "warta-acara",
+      "categories": [
+        15,
+        17,
+        18
+      ],
+      "categorySlugs": [
+        "warta-acara",
+        "ibadah-minggu",
+        "b-indonesia"
+      ],
+      "categoryNames": [
+        "Warta Acara",
+        "Ibadah Minggu",
+        "B. Indonesia"
+      ],
+      "tags": [
+        "ibadah",
+        "minggu",
+        "hkbp-perawang",
+        "tahun-baru",
+        "dung-taon-baru"
+      ],
+      "author": "Tim Multimedia",
+      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
+      "image": "https://cdn.hkbpperawang.org/assets/2027/cover-ibadah-minggu-setelah-tahun-baru-id-a8b690c743cf3049125f75d3044ebad70c539c24b88aae5292b91f1b05f4d598.webp",
+      "rawImage": "https://cdn.hkbpperawang.org/assets/2027/cover-ibadah-minggu-setelah-tahun-baru-id-a8b690c743cf3049125f75d3044ebad70c539c24b88aae5292b91f1b05f4d598.webp",
+      "excerpt": "Tata Acara dan Warta Jemaat Ibadah Minggu Dung Taon Baru, 3 Januari 2027, Bahasa Indonesia. Topik: Hati yang Bersyukur kepada Tuhan (Mazmur 147:1-11).",
+      "seoTitle": "Ibadah Minggu Dung Taon Baru di HKBP Perawang",
+      "seoDesc": "Ikuti Ibadah Minggu Dung Taon Baru bersama HKBP Perawang, 3 Januari 2027. Topik: Hati yang Bersyukur kepada Tuhan (Mazmur 147:1-11).",
+      "seoTarget": "Ibadah Minggu Setelah Tahun Baru",
+      "pdfUrl": "https://drive.google.com/open?id=13bWP2v0GT4IkF08-1SHWQm1pQ814GxnT&usp=drive_fs",
+      "driveId": "13bWP2v0GT4IkF08-1SHWQm1pQ814GxnT",
+      "embeds": [
+        "https://drive.google.com/file/d/13bWP2v0GT4IkF08-1SHWQm1pQ814GxnT/preview"
+      ],
+      "sourcePath": "warta-acara/2027/01_Januari/03/ibadah-minggu-setelah-tahun-baru-id.md",
+      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=13bWP2v0GT4IkF08-1SHWQm1pQ814GxnT&usp=drive_fs\"",
+      "sourceBlobSha": "a8ca2663eac35b75302f8766e824bdb5ce0e85ba"
+    },
+    {
       "id": 854997824,
       "slug": "hati-yang-bersyukur-kepada-tuhan-lukas-2-25-32",
       "title": "Hati yang Bersyukur kepada Tuhan (Lukas 2:25-32)",
@@ -1043,60 +1097,6 @@
       "sourcePath": "warta-acara/2027/01_Januari/03/parmingguon-minggu-dung-taon-baru-btk.md",
       "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=1eFOgauHIPIwZpPn6dh8AfSHCrLtAIJ8A&usp=drive_fs\"",
       "sourceBlobSha": "22ad37c9be5222a999decd7254a19cfd19543442"
-    },
-    {
-      "id": 808338729,
-      "slug": "ibadah-minggu-setelah-tahun-baru-id",
-      "title": "Ibadah Minggu Setelah Tahun Baru",
-      "worshipDate": "2027-01-03",
-      "date": "2027-01-02T17:13:57+07:00",
-      "createdAt": "2027-01-02T17:13:58+07:00",
-      "modified": "2027-01-02T17:13:58+07:00",
-      "status": "draft",
-      "featured": false,
-      "format": "artikel",
-      "section": "warta",
-      "storageFolder": "2027/01_Januari/03",
-      "link": "https://www.hkbpperawang.org/warta-acara/ibadah-minggu-setelah-tahun-baru-id",
-      "categorySlug": "warta-acara",
-      "categories": [
-        15,
-        17,
-        18
-      ],
-      "categorySlugs": [
-        "warta-acara",
-        "ibadah-minggu",
-        "b-indonesia"
-      ],
-      "categoryNames": [
-        "Warta Acara",
-        "Ibadah Minggu",
-        "B. Indonesia"
-      ],
-      "tags": [
-        "ibadah",
-        "minggu",
-        "hkbp-perawang",
-        "tahun-baru",
-        "dung-taon-baru"
-      ],
-      "author": "Tim Multimedia",
-      "authorRole": "Kontributor & Pelayanan Media Jemaat HKBP Perawang",
-      "image": "https://cdn.hkbpperawang.org/assets/2027/cover-ibadah-minggu-setelah-tahun-baru-id-a8b690c743cf3049125f75d3044ebad70c539c24b88aae5292b91f1b05f4d598.webp",
-      "rawImage": "https://cdn.hkbpperawang.org/assets/2027/cover-ibadah-minggu-setelah-tahun-baru-id-a8b690c743cf3049125f75d3044ebad70c539c24b88aae5292b91f1b05f4d598.webp",
-      "excerpt": "Tata Acara dan Warta Jemaat Ibadah Minggu Dung Taon Baru, 3 Januari 2027, Bahasa Indonesia. Topik: Hati yang Bersyukur kepada Tuhan (Mazmur 147:1-11).",
-      "seoTitle": "Ibadah Minggu Dung Taon Baru di HKBP Perawang",
-      "seoDesc": "Ikuti Ibadah Minggu Dung Taon Baru bersama HKBP Perawang, 3 Januari 2027. Topik: Hati yang Bersyukur kepada Tuhan (Mazmur 147:1-11).",
-      "seoTarget": "Ibadah Minggu Setelah Tahun Baru",
-      "pdfUrl": "https://drive.google.com/open?id=13bWP2v0GT4IkF08-1SHWQm1pQ814GxnT&usp=drive_fs",
-      "driveId": "13bWP2v0GT4IkF08-1SHWQm1pQ814GxnT",
-      "embeds": [
-        "https://drive.google.com/file/d/13bWP2v0GT4IkF08-1SHWQm1pQ814GxnT/preview"
-      ],
-      "sourcePath": "warta-acara/2027/01_Januari/03/ibadah-minggu-setelah-tahun-baru-id.md",
-      "rawMarkdown": "pdf_url=\"https://drive.google.com/open?id=13bWP2v0GT4IkF08-1SHWQm1pQ814GxnT&usp=drive_fs\"",
-      "sourceBlobSha": "0b4f158c0d9ab91daddad1df8bc22fcd9c8c2966"
     },
     {
       "id": 599699153,
