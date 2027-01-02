@@ -1,12 +1,12 @@
 ---
 id: 854997824
 slug: "hati-yang-bersyukur-kepada-tuhan-lukas-2-25-32"
-title: "Hati yang Bersyukur kepada Tuhan (Lukas 2:25-32)"
+title: "Hati yang Bersyukur kepada Tuhan (Mazmur 147:1-11)"
 post_date: "2027-01-02 17:17:00"
 created_at: "2027-01-02 17:14:26"
-modified: "2027-01-02 17:16:21"
+modified: "2027-01-02 17:41:56"
 post_excerpt: "Hati yang bersyukur bukanlah hati yang seluruh keinginannya sudah terpenuhi, melainkan hati yang tetap mengenal Tuhan sebagai sumber kehidupan."
-post_status: "schedule"
+post_status: "publish"
 type: "post"
 format: "artikel"
 author: "HKBP Perawang"
@@ -16,16 +16,15 @@ custom_fields:
     author: "HKBP Perawang"
     author_img: "https://cdn.hkbpperawang.org/assets/images/blank-profile-picture-66sgf03960.webp"
     post_format: "artikel"
-    seo_target: "renungan Lukas 2:25-32 hati yang bersyukur kepada Tuhan"
-    site_seo_title: "Hati yang Bersyukur kepada Tuhan (Lukas 2:25-32) | Renungan HKBP Perawang"
-    site_seo_desc: "Renungan Warta Jemaat HKBP Perawang 3 Januari 2027 dari Lukas 2:25-32 tentang hati yang bersyukur kepada Tuhan yang membangun kembali dan memulihkan umat-Nya."
+    seo_target: "renungan Mazmur 147:1-11 hati yang bersyukur kepada Tuhan"
+    site_seo_title: "Hati yang Bersyukur kepada Tuhan (Mazmur 147:1-11) | Renungan HKBP Perawang"
+    site_seo_desc: "Renungan Warta Jemaat HKBP Perawang 3 Januari 2027 dari Mazmur 147:1-11 tentang hati yang bersyukur kepada Tuhan yang membangun kembali dan memulihkan umat-Nya."
 taxonomy:
     category:
         - renungan
     post_tag:
         - renungan
-        - lukas-2
-        - simeon
+        - mazmur-147
         - tahun-baru
         - syukur
 ---
