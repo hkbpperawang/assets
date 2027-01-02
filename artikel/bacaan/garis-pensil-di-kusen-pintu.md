@@ -4,9 +4,9 @@ slug: "garis-pensil-di-kusen-pintu"
 title: "Garis Pensil di Kusen Pintu"
 post_date: "2027-01-02 06:30:00"
 created_at: "2027-01-01 17:59:31"
-modified: "2027-01-01 17:59:54"
+modified: "2027-01-02 18:25:47"
 post_excerpt: ""
-post_status: "schedule"
+post_status: "publish"
 type: "post"
 format: "artikel"
 author: "Tim Multimedia"
@@ -38,7 +38,7 @@ Sesudah itu ada cerita Yesus yang berumur dua belas tahun di Bait Allah, duduk d
 >
 > Lukas 2:52 (TB)
 
-![Anak berdiri tegak di kusen pintu kayu sementara ibunya menandai tingginya dengan pensil](https://cdn.hkbpperawang.org/assets/2027/inline-garis-pensil-di-kusen-pintu-7c7811b43a6b5a94553482328c36c054c4b21e903175b910425299f8cc6f9b0d.webp)
+![Ibu berambut panjang menandai tinggi anaknya dengan pensil di kusen pintu kayu](https://cdn.hkbpperawang.org/assets/2027/inline-garis-pensil-di-kusen-pintu-127741ac8e86b4ccf6e0ea93c941e06ce9cc19879e7c6d2a6ef9b5f24ecf502c.webp)
 *Garis pensil baru di kusen pintu, sedikit di atas garis yang lama.*
 
 ## Tahun-tahun yang tidak diceritakan
