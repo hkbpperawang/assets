@@ -4,7 +4,7 @@ slug: "dididik-oleh-kasih-karunia"
 title: "Dididik oleh Kasih Karunia"
 post_date: "2026-12-17 06:30:00"
 created_at: "2026-12-16 18:01:40"
-modified: "2026-12-16 18:02:15"
+modified: "2027-01-02 18:24:51"
 post_excerpt: ""
 post_status: "publish"
 type: "post"
@@ -34,7 +34,7 @@ Paulus memakai kata yang mirip untuk menggambarkan kasih karunia. Kasih karunia 
 
 Ayat itu menaruh dua kedatangan dalam satu napas. Kasih karunia sudah nyata, itu kedatangan Kristus yang pertama. Kita menantikan penyataan kemuliaan-Nya, itu kedatangan yang masih kita tunggu. Di antara keduanya ada ruang hidup kita, dan Paulus mengisi ruang itu dengan kata mendidik. Menanti, dalam ayat ini, adalah masa latihan.
 
-![Seorang ibu memegang tangan anaknya di tepi jalan kampung yang tenang, mengajarinya melihat ke kiri dan ke kanan sebelum menyeberang](https://cdn.hkbpperawang.org/assets/2026/inline-dididik-oleh-kasih-karunia-d19b9d4dc1daa74347422c4e0e994ccf0b4d17a380a4e9862f25df3f995cf8ff.webp)
+![Ibu berambut panjang menemani anaknya di jalan desa sambil menunjuk ke depan](https://cdn.hkbpperawang.org/assets/2027/inline-dididik-oleh-kasih-karunia-7e6da39e9c0c024678597f36a67267b6f64bcd155bfc0d8b160db296ad9b652d.webp)
 *Seorang ibu mengajari anaknya menyeberang jalan.*
 
 Latihan itu pertama-tama menyentuh cara kita mengatur diri sendiri. Paulus menyebutnya hidup bijaksana. Ukurannya kelihatan pada hal-hal kecil yang tidak dilihat orang: mulut yang ditahan sebelum membalas kata kasar di grup keluarga, belanja yang dipikir ulang padahal barangnya sedang diskon, janji yang ditepati walau tidak ada yang menagih. Kasih karunia melatih kita di tempat-tempat sepi seperti itu, jauh dari panggung gereja.
