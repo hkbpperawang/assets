@@ -4,15 +4,15 @@ slug: "tangan-kanan-yang-dipegang"
 title: "Tangan Kanan yang Dipegang"
 post_date: "2026-12-31 06:30:00"
 created_at: "2026-12-30 18:01:14"
-modified: "2026-12-30 18:01:41"
+modified: "2027-01-02 18:25:22"
 post_excerpt: "Yesaya 41:10 dan 41:13 berjanji bahwa TUHAN memegang tangan kanan umat-Nya. Renungan tentang tangan yang tetap harus bekerja dan gemetar, tetapi dipegang oleh tangan Tuhan yang tidak melepaskan."
-post_status: "schedule"
+post_status: "publish"
 type: "post"
 format: "artikel"
 author: "Tim Multimedia"
 author_img: "https://cdn.hkbpperawang.org/assets/images/blank-profile-picture-66sgf03960.webp"
 custom_fields:
-    featured_image_url: "https://cdn.hkbpperawang.org/assets/2026/cover-tangan-kanan-yang-dipegang-9203840fee0c8ab2cdea66e21aafa63f029766ea51aa72f197ba1cee1f4578e2.webp"
+    featured_image_url: "https://cdn.hkbpperawang.org/assets/2027/cover-tangan-kanan-yang-dipegang-9f519204aab476f1d200eccd8f4b276f509ce115559cec36649c91a743637f82.webp"
     author: "Tim Multimedia"
     author_img: "https://cdn.hkbpperawang.org/assets/images/blank-profile-picture-66sgf03960.webp"
     post_format: "artikel"
@@ -44,7 +44,7 @@ Tangan kanan adalah tangan yang bekerja bagi kebanyakan orang. Tangan itu yang m
 
 Pekerjaannya tetap harus dikerjakan. Formulirnya tetap harus ditandatangani, jalan di depan tetap harus dilewati, dan rasa gemetar itu mungkin tidak langsung berhenti. Yang berubah adalah siapa yang memegang tangan kita selagi kita melangkah.
 
-![Seorang anak menyeberang jalan sambil tangannya dipegang erat oleh orang tuanya](https://cdn.hkbpperawang.org/assets/2026/inline-tangan-kanan-yang-dipegang-4bf59d9a66ff1f2826c86f7af843292b5a3bec1ee1af3807e685ebf4f9f6708c.webp)
+![Ibu berambut panjang menggandeng tangan anaknya menyeberang jalan desa](https://cdn.hkbpperawang.org/assets/2027/inline-tangan-kanan-yang-dipegang-7ee65a0724fb8fdda6b3a7d0b314c14f1dbd82e576b34ccda4825af6344c7923.webp)
 *Seorang anak menyeberang jalan, tangannya dipegang orang tuanya.*
 
 Anak kecil yang menyeberang jalan kadang menarik tangannya karena ingin berlari. Orang tuanya tidak melepaskan pegangan itu. Ia justru mempereratnya sampai mereka sampai di seberang. Anak itu tetap berjalan dengan kakinya sendiri, tetapi keselamatannya tidak bergantung pada kuatnya genggaman anak itu.
